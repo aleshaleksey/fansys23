@@ -3403,8 +3403,8 @@ ___
 
 **Upcast**: For every MP die above 5, the spell can either:
 
-- Target an extra entity for immunity to all conditions.
-- Last for an extra hour, or,
+- Target an extra entity, or
+- Last for an extra hour, or
 - Grant immunity to an additional condition to all targets of the spell.
 
 **Global**: The spell last for 1 week. For every 2 MP dice above 10, the spell lasts for an extra week.

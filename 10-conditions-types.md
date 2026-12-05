@@ -650,7 +650,7 @@ A grappled character has a movement speed of 0ft.
 - A grappled character that is in full concealment is instead considered to have only heavy concealment vs the grappling creature.
 
 #### Inaudible
-A silent character makes no sound. It can neither make sounds willingly or unwillingly.
+An inaudible character makes no sound. It can neither make sounds willingly or unwillingly.
 
 - It cannot complete incantations or communicate verbally. If the entity makes an attempt to do so, it fails and its action is wasted.
 - Rolls to detect the character based on sound ALWAYS fail.

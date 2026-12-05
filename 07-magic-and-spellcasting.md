@@ -36,11 +36,11 @@ ___
 Spells can be viewed as recipes or instructions for calling forth supernatural forces. They are generally at least somewhat fixed in their formulation and procedure and have the following components.
 
 1. **Kinetic Components**: A set of defined, obvious gestures or movements. An "immobilised" or "restrained" caster cannot perform these. (conditions that imply "immobilised" fall under this category). Spells with kinetic components provoke attacks of opportunity. Holding objects in one or more hands (or other prehensile appendages), in and of itself, does not prevent a caster from performing kinetic components, unless it is explicitly stated in the spell description/limitations.
-2. **Incantation components**: A set of defined, well enunciated words or sounds. A "silenced" or "silent" caster cannot perform these. (conditions that imply inability to produce defined sound fall under this category).
+2. **Incantation components**: A set of defined, well enunciated words or sounds. A "aphonic" or "inaudible" caster cannot perform these. (conditions that imply inability to produce defined sound fall under this category).
 3. **Material Components**: Items or ingredients which are required for, and consumed during, the casting of some spells. The caster must be in contact with the material components for local spellcasting, or within close range of it for the casting of a global spell. Typical material components
 4. **Focus**: A symbolic item of some kind which is required to channel some spell. The focus is not consumed when the spell is cast, and can be reused. The caster must be in contact with the focus for local spellcasting, or within close range of it for the casting of a global spell.
 
-As a consequence, a caster who is "restrained" or "immobilised" cannot cast spells with kinetic components and a caster who is "aphonic" or "silenced" cannot cast spells with incantation components.
+As a consequence, a caster who is "restrained" or "immobilised" cannot cast spells with kinetic components and a caster who is "aphonic" or "inaudible" cannot cast spells with incantation components.
 
 ___
 ### Spell ranges

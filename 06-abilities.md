@@ -268,7 +268,7 @@ ___
 
 **Limitations**:
 
-- A character that is "aphonic", "silenced", or otherwise cannot produce sound cannot use "bard song".
+- A character that is "aphonic", "inaudible", or otherwise cannot produce sound cannot use "bard song".
 - A character that is "deafened" or otherwise cannot perceive sound cannot be affected by "bard song".
 
 **Special**: On a perform roll of 24 or higher, a resistance of the performer's choice becomes an immunity for the duration of the song.
@@ -2514,7 +2514,7 @@ ALTERNATIVELY, instead of picking a condition, if the spell has ONLY incantation
 **Limitations**:
 
 - Only spells with incantation components can be modified with spellsong.
-- A character that is "aphonic", "silenced", or otherwise cannot produce sound cannot use "spellsong".
+- A character that is "aphonic", "inaudible", or otherwise cannot produce sound cannot use "spellsong".
 - A character that is "deafened" or otherwise cannot perceive sound cannot be affected by "spellsong".
 
 **Spellsong table**: It should be noted that conditions from the "conditions" column can be applied or cured with spellsong, but conditions from the "cured only" column can be cured, but not applied, at that level of spellsong.

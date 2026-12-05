@@ -167,10 +167,10 @@ Lizard folk are superficially similar to [Dragonkin](#dragonkin-level-1-template
 - **Type**: Humanoid (needs to breathe, drink, eat and sleep). Ages.
 - **Proficiencies**: One appropriate language.
 
-**Weaknesses (-3)**
+**Penalties (-3)**
 
-- Slow swim speed (30ft)
-- Disadvantage to endurance based rolls in severe and extreme cold.
+- Slow swim speed (30ft) (-1)
+- Disadvantage to endurance based rolls in severe and extreme cold. (-2)
 
 **Extra: (+6)**
 
@@ -210,7 +210,7 @@ The sea people are a race of humanoids that live in and around the islands of th
 
 - Water breathing (2 points)
 - Resistance to "Cold" OR +2 Swim. (2 point)
-- Resistance to "Aphonia".
+- Resistance to "Aphonia (1 point)".
 
 **Race boon (level 8 and 16): (6 points)**
 
@@ -234,7 +234,7 @@ This is a race of winged humanoids that live in high and isolated places, as wel
 + 2 to Fly (2 point)
 + 1 to Observe (1 point)
 
-**Race boon: (6 points)**
+**Race boon (level 8 and 16): (6 points)**
 
 - +1 fly level.
 - +10 fly speed or +1 hour to flight endurance.
@@ -250,7 +250,7 @@ All dragonkin templates share the following properties and race boons:
 - **Movement**: Walk 30ft
 - **Sight**: Normal, Keen senses: Smell" (1 point)
 - **Type**: Humanoid (needs to breathe, drink, eat, and sleep). Dragonkin age.
-- **Proficiencies**: One appropriate language. (1 point ~)
+- **Proficiencies**: One appropriate language.
 
 
 **Race boon (level 8 and 16): (6 points)**
@@ -268,6 +268,11 @@ ___
 - **Stats**: (Str: 0, Dex: 0, Con: +1, Int: 0, Wis: -2, Cha: +2) (1 point)
 - **Proficiencies**: One additional tool. (1 point ~)
 
+**Extra (5 points)**:
+
+- Resistance to one of: "fire & grappled", (2)
+- Elementalism: Blast (fire) (Flavour: Breath) (3)
+
 **Alternative Race boon (level 8 and 16): (6 points)**
 
 - Immunity to Fire and advantage vs: "Incapacitated"
@@ -282,7 +287,7 @@ ___
 **Extra (5 points)**:
 
 - Resistance to one of: "ice & grappled", (2)
-- Elemental Blast (Flavour: Breath) (3) (Must be same element)
+- Elementalism: Blast (ice) (Flavour: Breath) (3)
 
 **Alternative Race boon (level 8 and 16): (6 points)**
 
@@ -327,7 +332,7 @@ ___
 **Extra (7 points)**:
 
 - Resistance to "lightning & deafened": (4)
-- Elemental Blast (Flavour: Breath) (3) (Must be same element)
+- Elemental Blast (lightning) (Flavour: Breath) (3).
 
 **Alternative Race boon (level 8 and 16): (6 points)**
 

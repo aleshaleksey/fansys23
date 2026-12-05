@@ -2315,7 +2315,7 @@ ___
 |Material Component|A polished amber sphere which crumbles to ash when the spell ends|(5,5)
 |Save|CHA, harmless|
 
-**Description**: Create a barrier with a radius of **up to** 15ft around the target. All entities within the barrier have resistance to piercing damage from ranged weapons, pressure damage, and lightning damage from outside the barrier. If the barrier's radius is reduced to 5ft, resistance is also gained to those damage types within the barrier. The spell causes all noxious gases and airborne particles to dissipate, nullifying the their effect in the area of the spell. Any hostile entity trying to enter the limits of the barrier must succeed a STR save or be unable to progress.
+**Description**: Create a barrier with a radius of **up to** 15ft around the target. All entities within the barrier have resistance to piercing damage from ranged weapons, pressure damage, and lightning damage from outside the barrier. If the barrier's radius is reduced to 5ft, resistance is also gained to damage from those attacks that originate within the barrier. The spell causes all noxious gases and airborne particles to dissipate, nullifying the their effect in the area of the spell. Any hostile entity trying to enter the limits of the barrier must succeed a STR save or be unable to progress.
 
 **Limitation**:
 
@@ -2399,7 +2399,7 @@ ___
 |Material|A bowl filled with water, the bowl smashes when the spell is cast|(3)
 |Save|CHA, harmless|
 
-**Description**: Create a barrier with a radius of **up to** 10ft around the target. All entities within the barrier have resistance to piercing, shear, slashing and percussive damage from attacks from outside the barrier, as well as pressure and fire damage from the outside. If the barrier's radius is reduced to 5ft, resistance is also gained to those damage types within the barrier.
+**Description**: Create a barrier with a radius of **up to** 10ft around the target. All entities within the barrier have resistance to piercing, shear, slashing and percussive damage from attacks from outside the barrier, as well as pressure and fire damage from the outside. If the barrier's radius is reduced to 5ft, resistance is also gained to damage from those attacks that originate within the barrier.
 
 **Limitation**:
 
@@ -3403,9 +3403,9 @@ ___
 
 **Upcast**: For every MP die above 5, the spell can either:
 
-- target an extra 2 entities, or,
-- last for an extra hour, or,
-- grant immunity to an additional condition (from the five listed).
+- Target an extra entity for immunity to all conditions.
+- Last for an extra hour, or,
+- Grant immunity to an additional condition to all targets of the spell.
 
 **Global**: The spell last for 1 week. For every 2 MP dice above 10, the spell lasts for an extra week.
 

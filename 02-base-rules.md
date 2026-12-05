@@ -113,7 +113,7 @@ This relies on the property of statistics that if you roll 2d12 enough times, yo
  1. You are in a relatively safe environment, free of distractions and threats.
  2. You are performing a routine, autonomous or habitual task (eg biological functions, general movement, performing a profession or skill in which you have at least one skill point).
 
-This works because the average of 2d12 is 13, but to discourage playing it safe, we round down.
+This works because the average of 2d12 is 13, but to discourage playing it safe, we 'round' down to 12.
 
 **Auto-failing:** An entity automatically fails if it cannot perform the roll. For example a paralysed entity cannot succeed on a jump roll.
 
@@ -129,7 +129,7 @@ For many skill rolls the threshold is written as "Opposed vs [skill name]". It i
 ___
 #### Turning an opposed roll into a Threshold.
 
-An opposed roll can be converted into a threshold by taking the bonus or malus and adding 13 instead of rolling (usually 2d12).
+An opposed roll can be converted into a threshold by taking the bonus or malus and adding 12 instead of rolling (usually 2d12).
 
 ___
 #### Precedence of Rolls: Thresholds (DC), and opposing rolls
@@ -582,7 +582,7 @@ Each component has certain properties, conditions under which it adds to HiT, an
 
 Normally, **HiT = [10 + Base + Evasion + Deflection + Shield + Armour]**.
 
-**Active** groups of HiT are included only against attacks when the target is aware of the attack and can do something about it. Thus an attack by an assassin, whose target is unaware of it bypasses "evasion" and "deflection" groups. Active groups *do not* protect a character when it is:
+**Active** groups of HiT are included only against attacks when the target is aware of the attack and can do something about it. Thus an attack by an assassin, whose target is unaware of it bypasses "evasion" and "shield" groups. Active groups *do not* protect a character when it is:
 
 - "surprised"
 - "restrained"
@@ -819,6 +819,10 @@ This table provides a quick lookup for Nat + Base. (Sup + Base is **exactly** th
 |5||6|7|8|9|
 |6||7|8|9|10|
 |7||8|9|10|11|
+|8||9|10|11|12|
+|9||10|11|12|13|
+|10||11|12|13|14|
+|11||12|13|14|15|
 
 ___
 #### Size rules table

@@ -955,7 +955,7 @@ Foresight: +2
 |||||
 |[Foresight](../06-abilities.md#foresight)||||
 |[Bard Song IV](../06-abilities.md#bard-song-i-iv)||||
-|[Spell Song IV](../06-abilities.md#bard-song-i-iv)||||
+|[Spell Song IV](../06-abilities.md#spellsong-i-iv)||||
 |[Divine Strike](../06-abilities.md#divine-strike)||||
 |[Arcane Interception](../06-abilities.md#arcane-interception)||||
 |[Deflection](../06-abilities.md#deflection)||||

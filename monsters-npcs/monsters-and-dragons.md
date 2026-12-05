@@ -960,7 +960,7 @@ ___
 |Keen Senses: Sight, Hearing|||A griffon has advantage of observe, rolls based on sight and hearing.|
 |Skills|||"Observe" +5, "Fly" +6, "Climb" +5, "Athletics" +5, "Swim" +5, "Nature" +2|
 
-A griffon has the head and wings of a giant eagle of a lion. It is a proud and intelligent predator. Sometimes humanoids steal their eggs to raise them as mounts, but breeding and training griffons is extremely difficult and lengthy, so it is rare for griffons to be used as mounts.
+A griffon has the head and wings of a giant eagle and the torso and front limbs of a lion. It is a proud and intelligent predator. Sometimes humanoids steal their eggs to raise them as mounts, but breeding and training griffons is extremely difficult and lengthy, so it is rare for griffons to be used as mounts.
 
 Griffons hunt by diving down onto its prey and breaking its back. If it's prey is not killed by the initial attack, the griffon carries it up into the air and drops it from a height before repeating the process. Griffons are fiercely territorial and attempt to drive off interlopers. If they cannot do so with warning displays, they will generally do so by tearing apart the intruders. Griffons will even attack much larger and stronger prey, but will only fight to the death in such a case if they are defending offspring.
 

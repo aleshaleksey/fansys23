@@ -294,7 +294,7 @@ Every time a character levels up it gains:
 + [4 + Int] skill points to put into skill ranks and proficiencies.
 + Every ODD level: 1 skill to add to background skills
 
-A character must spend all points when it levels up. It cannot horde unspent points waiting for the next level.
+A character must spend all points when it levels up. It cannot horde unspent points waiting for the next level. A character can assign skill points before level points to meet the prerequisites on an ability if needed.
 
 At level one a character starts with:
 

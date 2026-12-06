@@ -360,4 +360,4 @@ Every time a character levels up, it gains the following:
 + [4 + Int] skill points to put into skill ranks and proficiencies.
 + Every ODD level: 1 skill to add to background skills
 
-All points must be assigned at the end of a level up and cannot be hoarded or carried over.
+All points must be assigned at the end of a level up and cannot be hoarded or carried over. Assignment of skill points, background skills, and level points is interchangeable for the sake of satisfying prerequisites for abilities (a character can assign skill points before level points to meet the prerequisites on an ability if needed).

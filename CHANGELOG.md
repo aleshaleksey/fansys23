@@ -738,6 +738,15 @@ ___
 - [Debilitating Strike](06-abilities.md#debilitating-strike): Now follows general rules (save at the start of each turn to end).
 - [Bind Familiar](06-abilities.md#bind-familiar-i-iv): Amended clause that explains how familiar's ability/resistance works.
 
+### Spells
+- Added healing descriptor to:
+  - [Healing Seed](08-spell-list.md#healing-seed)
+  - [Edict of Life](08-spell-list.md#edict-of-life)
+  - [Fairy Ball/Masquerade](08-spell-list.md#fairy-ballmasquerade)
+  - [Fairy Feast](08-spell-list.md)
+  - [Regrowth](08-spell-list.md#regrowth)
+  - [Spirit Restoration](08-spell-list.md#spirit-restoration)
+
 ### Skills
 - Adjust thresholds for [Knowledge: Arcana](05-skills.md#knowledge) and [Track](05-skills.md#track) to make them make a bit more sense.
 

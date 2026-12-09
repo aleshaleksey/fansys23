@@ -2800,7 +2800,7 @@ ___
 ___
 ### Healing Seed
 
-|Name|Healing Seed [Earth, Life, Nature, Spring]|
+|Name|Healing Seed [Earth, Healing, Life, Nature, Spring]|
 |-|-|
 |Scope|local|
 |MP Dice|4|
@@ -3715,7 +3715,7 @@ ___
 
 ### Fairy Feast
 
-|Name|Fairy Feast [Incantation, Nature, Spirit]|
+|Name|Fairy Feast [Healing, Incantation, Nature, Spirit]|
 |-|-|
 |Scope|global|
 |MP Dice|12 (special)|
@@ -4203,7 +4203,7 @@ ___
 ___
 ### Spirit Restoration
 
-|Name|Spirit Restoration [Incantation, Nature, Spirit]|
+|Name|Spirit Restoration [Healing, Incantation, Nature, Spirit]|
 |-|-|
 |Scope|local|(5 x 6 = 30)
 |MP Dice|6(special!)|
@@ -4672,7 +4672,7 @@ Finally, the resurrected must sacrifice at least 1 level worth of mortals, of th
 ___
 ### Regrowth
 
-|Name|Regrowth [Life, Nature]|
+|Name|Regrowth [Healing, Life, Nature]|
 |-|-|
 |Scope|local|
 |MP Dice|8|
@@ -4735,7 +4735,7 @@ Thereafter, the caster can use their main action to open or close a fissure anyw
 
 ___
 ### Fairy Ball/Masquerade
-|Name|Fairy Ball/Masquerade [Nature, Kinetic, Spirit]|
+|Name|Fairy Ball/Masquerade [Healing, Nature, Kinetic, Spirit]|
 |-|-|
 |Scope|local (global)|58 (41)
 |MP Dice|9 (36)|

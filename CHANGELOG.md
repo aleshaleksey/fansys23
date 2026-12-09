@@ -730,6 +730,7 @@ ___
 - Correct error in [components of HiT](02-base-rules.md#components-of-hit) (deflection is not lost when surprised, shield is).
 - Extend [NAP table](02-base-rules.md#nap-from-base-and-nat).
 - Clarify that abilities and skills can be assigned interchangeably at [levelling up](01-character-creation.md#levelling-up), as needed.
+- Fix the wording on [when saves are made](04-combat.md#damage-and-effects-over-time) (one turn, longer than one turn).
 
 ### Abilities
 - [Bard Song](06-abilities.md#bard-song-i-iv) is strengthened a little (roll advantage is obtained one level lower).

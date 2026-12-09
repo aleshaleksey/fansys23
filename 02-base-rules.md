@@ -561,6 +561,8 @@ A character starts with one good save at level 1, and can gain more good saves w
 
 [Conditions](10-conditions-types.md#conditions-in-detail) can give characters disadvantage of a saving throw, or prevent success completely. Likewise outside factors can also give bonus, penalties, advantage and disadvantage on saves.
 
+When exactly a save should made is discussed in ["Combat: Damage and effects over time"](04-combat.md#damage-and-effects-over-time).
+
 ___
 ### Hit Threshold (HiT)
 

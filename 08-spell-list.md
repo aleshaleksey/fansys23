@@ -683,13 +683,13 @@ ___
 |Range|60ft|+1
 |Duration|1 min (1 hour+)|+3
 |Components|incantation, kinetic|-1
-|Conditions|Grappled|+2
-|Limitations|There must be plant life (at least "medium") within 120ft|-2 
+|Conditions|Restrained|+2
+|Limitations|There must be plant life (takes up at least a 5ft square) within 120ft|-2 
 |Save|DEX or STR|-1
 
 **Description**: Vigorous plant life sprouts and grasps at all targets in range. Entities that start their turn within the area of effect must succeed a DEX or STR save or be "restrained". The save is repeated every turn that an entity is in the area of effect. The area of effect is also transformed into difficult terrain for the duration of the spell.
 
-**Special**: The plant life in a square can be destroyed by dealing 1 dice of damage to it (other than "piercing" damage). It regrows at the start of the caster's turn.
+**Special**: The plant life in a square can be destroyed by dealing 1 dice of damage to it (other than "piercing" damage). The plants have a HiT of 6 and automatically fail saves. It regrows at the start of the caster's turn.
 
 **Upcast (local)**: Increase the radius by 5ft for every extra 1MP die above 1 of cost paid.
 

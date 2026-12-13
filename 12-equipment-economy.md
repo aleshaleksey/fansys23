@@ -84,13 +84,15 @@ By default, this game uses an anachronistic mix of modern pound (lb) measurement
 | Obol                  | 1/600      | 1                     | 0.76       |
 | Drachma               | 1/100      | x6                    | 4.5        |
 | Dekadrachma           | 1/10       | x60                   | 45         |
-| Silver penny          | 1/300[1]   | x2                    | 1.5        |
-| Novgorod Grivna[2]    | 9/20       | x270                  | 204        |
-| "silver trade bar"[3] | 1/2        | x300                  | 228        |
+| Denarius[1]           | 1/150      | x4                    | 3          |
+| Silver penny          | 1/300[2]   | x2                    | 1.5        |
+| Novgorod Grivna[3]    | 9/20       | x270                  | 204        |
+| "silver trade bar"[4] | 1/2        | x300                  | 228        |
 
-1. Remember, we're using modern lb and a "modified" penny and not the measure with 240d/lb.
-2. This was a trade bar used ~10th-15th centuries AD.
-3. This is an approximate Grivna which gives simpler and nicer calculations.
+1. The weight of the denarius decreased from 1/100lb to 1/150lb over the course of Roman history.
+2. Remember, we're using modern lb and a "modified" penny and not the measure with 240d/lb.
+3. This was a trade bar used ~10th-15th centuries AD.
+4. This is an approximate Grivna which gives simpler and nicer calculations.
 
 More importantly, the lists will give a cost in "days of labour", which are equivalent to 12 man-hours, as availability of labour to convert stockpiled raw material into the final useable goods is a more important factor.
 
@@ -387,12 +389,15 @@ This table provides some numbers for how much of a resource one can expect to ha
 | ----------------- | -------------- | ------------- | -------------- | ---------- |
 | Wheat             | 2 per year     | 320lb         | 320lb          | 800lb      |
 | Apple             | 1 per year     | 4000lb        | 4000lb         | 8000lb     |
+| Honey             | 1 per year*    | 100-300lb     | 100-300lb      | 200-600lb  |
 | Lumber (softwood) | 1 per 20 years | 160,000lb     | 160,000lb      | 160,000lb  |
 | Lumber (hardwood) | 1 per 80 years | 80,000lb      | 80,000lb       | 80,000lb   |
 
 **Wheat**: Yield is per acre. Usually 1g of seeds was sown for 12-100g of harvest. Lower yield in earlier ages were associated with higher yields of straw which is also an important material. One peasant can work no more than two acres. 450lb of wheat can sustain one medium sized humanoid for a year.
 
 **Apples**: Apples (and other fruit) give a significantly higher harvest than wheat. However, one cannot live off apples alone and requires at least 5lb of apples by weight to obtain as much energy as 1lb of wheat. On the other hand, fruit can be made into jams and other luxury foods.
+
+**Honey**: Honey is a valuable commodity that is used as a sweetener, antiseptic, and ingredient in mead and other consumables. An acre can yield between 100lb-600lb of honey per year, depending the types of plants that grow there, providing there are enough bee hives in the vicinity to collect nectar and other materials. A single hive can collect 30-120lb of honey on an average year. It should be noted that bees do not respect borders. In ancient and medieval periods a hive had to be destroyed to collect the honey, and gave one yield per year. In the late period advances in beekeeping allowed honey to be harvested twice per month.
 
 **Lumber (softwood)**: Softwood can be used both as a building material and for firewood. Softwood is not as durable as hardwood (material level 1), however, on occasion it is valued higher. For example, pine is valued for shipbuilding. Softwood includes fast growing species such as pine, birch and eucalyptus. Softwood woodlands can be harvested every 20 years. Alternatively an area can be partially harvested more often. Regardless, the maximal yield is 8,000lb per acre per year. Excessive harvest of lumber can anger nature spirits and local deities and hence invite natural disasters.
 
@@ -436,6 +441,8 @@ See [Adventuring Gear](#adventuring-gear) for more common goods.
 | Bacon                 | 1           | 2         |       |
 | Olive oil(1 gallon)   | 10          | 1         |       |
 | Eggs (12)             | 2           | 2         |       |
+| Honey                 | 1           | 12        |       |
+| Jam                   | 1           | 8         |       |
 | Rations, good         | 3           | 3         |       |
 | Rations, expedition   | 2           | 8         |       |
 |                       |             |           |       |
@@ -452,6 +459,12 @@ See [Adventuring Gear](#adventuring-gear) for more common goods.
 A commoner requires 2lb of bread or similar food to sustain himself. However, most diets would include some fruits and vegetables and perhaps eggs.
 
 Different quality of diets have no mechanistic effects in game, although insufficient food intake will lead to [starvation](03-movement-exploration.md#characters-starvation-and-other-bad-ways-to-die).
+
+**Cider**: An alcoholic beverage made out of apples. Approximately 15lb of apples to make 10lb of cider.
+
+**Honey**: The sweetest thing most will have eaten, also used as an antiseptic, and may be used in the preparation of alchemical produce. The cost can vary between 2sp per lb to 120sp per lb, depending on the type of honey, period and locale. Honey keeps for years..
+
+**Jam**: Made by heating fruit with honey (or, in the late period, sugar). Good jam can keep for years.
 
 **Rations, good**: These are nutritious and mostly dry trail rations which can keep for up to a month or two. Rations generally require a small amount of preparation, but some can be eaten without cooking. A character with trail rations still needs to carry sufficient water to avoid dehydration.
 

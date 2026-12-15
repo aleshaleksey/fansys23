@@ -259,23 +259,26 @@ ___
 See the ["armour properties table"](11-weapons-armour.md#the-armour-table) for details on what the armour does.
 
 
-| Armour Type     | Weight (lb) | Cost (sp) | Material Cost (sp) | crafting days | "ancient" | "medieval" | "late"   |
-| --------------- | ----------- | --------- | ------------------ | ------------- | --------- | ---------- | -------- |
-| Leather Cuirass | 10          | 75        | 50                 | 3             | yes       | yes        | yes      |
-| Chain Shirt     | 20          | 280       | 200                | 5             | no        | yes        | yes      |
-| Full Padded     | 10          | 55        | 50                 | 1             | yes       | yes        | yes      |
-| Hide Armour     | 30          | 115       | 90                 | 3             | yes       | yes        | yes      |
-| Full Leather    | 20          | 150       | 100                | 6             | yes       | yes        | yes      |
-| Brigandine      | 38          | 420       | 300                | 15            | yes       | yes        | yes      |
-| Full Chain      | 55          | 1000      | 550                | 30            | no        | yes        | yes/rare |
-| Cuirass         | 46          | 840       | 460                | 24            | yes       | yes        | yes      |
-| Segmented Mail  | 60          | 1080      | 600                | 30            | no        | yes        | yes/rare |
-| Half Plate      | 60          | 1560      | 600                | 60            | no        | yes        | yes/rare |
-| Full Plate      | 65          | 2200      | 650                | 96            | no        | yes        | yes/rare |
-| Buckler         | 2           | 35        | 20                 | 1             | yes       | yes        | yes      |
-| Light Shield    | 6           | 40        | 20                 | 2.5           | yes       | yes        | yes      |
-| Heavy Shield    | 10          | 90        | 50                 | 5             | yes       | yes        | rare     |
-| Tower Shield    | 20          | 150       | 100                | 6             | yes       | yes        | rare     |
+| Armour Type         | Weight (lb) | Cost (sp) | Material Cost (sp) | crafting days | "ancient" | "medieval" | "late"   |
+| ------------------- | ----------- | --------- | ------------------ | ------------- | --------- | ---------- | -------- |
+| Leather Cuirass     | 10          | 75        | 50                 | 3             | yes       | yes        | yes      |
+| Chain Shirt         | 20          | 280       | 200                | 5             | no        | yes        | yes      |
+| Full Padded         | 10          | 55        | 50                 | 1             | yes       | yes        | yes      |
+| Hide Armour         | 30          | 115       | 90                 | 3             | yes       | yes        | yes      |
+| Full Leather        | 20          | 150       | 100                | 6             | yes       | yes        | yes      |
+| Brigandine          | 38          | 420       | 300                | 15            | yes       | yes        | yes      |
+| Full Chain          | 55          | 1000      | 550                | 30            | no        | yes        | yes/rare |
+| Cuirass             | 46          | 840       | 460                | 24            | yes       | yes        | yes      |
+| Segmented Mail      | 60          | 1080      | 600                | 30            | no        | yes        | yes/rare |
+| Half Plate          | 60          | 1560      | 600                | 60            | no        | yes        | yes/rare |
+| Full Plate          | 65          | 2200      | 650                | 96            | no        | yes        | yes/rare |
+| Buckler             | 2           | 35        | 20                 | 1             | yes       | yes        | yes      |
+| Light Shield        | 6           | 40        | 20                 | 2.5           | yes       | yes        | yes      |
+| Heavy Shield        | 10          | 90        | 50                 | 5             | yes       | yes        | rare     |
+| Tower Shield        | 20          | 150       | 100                | 6             | yes       | yes        | rare     |
+| Padded Barding      | 30          | 160       | 150                | 6             | yes       | yes        | yes      |
+| Ring/Chain Barding  | 60          | 1100      | 600                | 6             | yes       | yes        | rare     |
+| Plate/Scale Barding | 100         | 3400      | 1000               | 6             | yes       | yes        | rare     |
 
 ___
 
@@ -689,7 +692,7 @@ ___
 
 - A riding horse (use ["light horse"](monsters-npcs/beasts-and-plants.md#horse-light-level-2)) weighs between 500-1500lb and is trained to carry a rider or pulling a vehicle, but is not combat trained.
 - A draught horse weighs between 1500-2500lb and is trained for pulling a vehicle, but not riding or combat. Use ["heavy horse"](monsters-npcs/beasts-and-plants.md#horse-heavy-level-3).
-- A war horse weighs between 1000-2000lb and is trained for either riding or for pulling, but is always trained for combat. Use ["war horse"](monsters-npcs/beasts-and-plants.md#horse-war-level-4). A war horse might have a level above 4. Such a prized steed is often worth a literal fortune.
+- A war horse weighs between 1000-2000lb and is trained for either riding or for pulling, but is always trained for combat. Use ["warhorse"](monsters-npcs/beasts-and-plants.md#horse-war-level-4). A war horse might have a level above 4. Such a prized steed is often worth a literal fortune. Warhorses are usually trained to wear barding.
 
 **Humanoid Slave**: Humanoid slaves are used as servants, for menial labour, or as gladiators (amongst other roles). Slaves must be properly trained and indoctrinated to prevent them escaping. A mistreated slave may attempt to kill its master and/or escape. High-magic society may use supernatural means to bind more dangerous or valuable slaves. Societies that use slaves generally obtain them either by breeding or raiding and capturing. Some societies may sentence certain criminals, or defeated political rivals to a life of slavery. In such societies slaves are usually not particularly expensive, because of high availability and the omnivorous nature of most humanoids (you can feed them almost anything and they will survive). *Since slavery is often a contentious topic, it should be approached sensibly by players and game masters alike.*
 

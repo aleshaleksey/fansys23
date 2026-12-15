@@ -732,6 +732,7 @@ ___
 - Clarify that abilities and skills can be assigned interchangeably at [levelling up](01-character-creation.md#levelling-up), as needed.
 - Fix the wording on [when saves are made](04-combat.md#damage-and-effects-over-time) (one turn, longer than one turn).
 - Add a bit more details for a couple of none-adventuring commodities to [Equipment and Economy](12-equipment-economy.md).
+- Add barding to [armour](11-weapons-armour.md#armour) and [economy](12-equipment-economy.md#armour).
 
 ### Abilities
 - [Bard Song](06-abilities.md#bard-song-i-iv) is strengthened a little (roll advantage is obtained one level lower).

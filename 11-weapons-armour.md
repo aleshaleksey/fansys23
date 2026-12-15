@@ -38,6 +38,7 @@ Weapons and armour are an essential part of any combat heavy table top RPG syste
     - [Light Armour](#light-armour)
     - [Medium Armour](#medium-armour)
     - [Heavy Armour](#heavy-armour)
+    - [Barding](#barding)
     - [Shields](#shields)
 
 ___
@@ -674,6 +675,10 @@ Bonus Key:
 |Light Shield|Shield|S|3|4|6|4|
 |Heavy Shield|Shield|S|4|2|10|6|
 |Tower Shield|Shield|S|5|1|20|8|
+|||||||
+|Padded Barding|Barding|A|2|6|30|2|
+|Ring/chain Barding|Barding|A|4|3|60|8|
+|Plate/Scale Barding|Barding|A|6|1|100|10|
 
 ___
 ### Light Armour
@@ -710,11 +715,22 @@ ___
 
 Heavy armour consists of an under-layer (usually padded), a mid-layer (usually chain) and a shell layer on all parts of the body. This is heavy battlefield armour, it is not necessarily best suited for a long march, although that is often the best way of transporting it to said battlefield. This armour is used when maximum protection at all costs is needed. Heavy Armour gives a -4 penalty to all [Con] rolls related to endurance and a -2 penalty to attack rolls.
 
-**Segmented Mail:** This refers to any kind of mail other than chain mail, such as scale mail, banded mail and ring mail that covers most of the body. This kind of armour typically has a layer of padded armour beneath it and at least a chain shirt.
+**Segmented Mail**: This refers to any kind of mail other than chain mail, such as scale mail, banded mail and ring mail that covers most of the body. This kind of armour typically has a layer of padded armour beneath it and at least a chain shirt.
 
-**Half Plate:** This refers to armour with a padded under-layer, chain layer, cuirass and metal segments covering all parts off the body, but without fully secured joints.
+**Half Plate**: This refers to armour with a padded under-layer, chain layer, cuirass and metal segments covering all parts off the body, but without fully secured joints.
 
-**Full Plate:** A half plate with fully secured joints is considered a full plate here.
+**Full Plate**: A half plate with fully secured joints is considered a full plate here.
+
+___
+### Barding
+
+This is armour made specifically for mounts with four or more limbs. It often trades a degree of protection in return for reduced weight compared to armour. For example it generally protects the back, flanks and neck, but offers little protection to limbs or underbelly (or for flying mounts, back). Barding is generally not made for humanoids.
+
+**Padded Barding**: Usually made from several layers of pressed felt or cotton, it offers a similar degree of protection to padded armour. This barding provides the same [penalties](#armour-penalties) as medium armour.
+
+**Ring/Chain Barding**: Usually a layer of ring or chain segments atop padded barding. It offers additional protection (mostly against blade and arrow). This barding provides the same [penalties](#armour-penalties) as medium armour.
+
+**Plate/Scale Barding**: Heavy barding with skirts which also protects the upper limbs of a mount. It consists of a coat of metal plates (much like in a half plate armour) or scales atop a layer of padded barding. This barding provides the same [penalties](#armour-penalties) as heavy armour.
 
 ___
 ### Shields

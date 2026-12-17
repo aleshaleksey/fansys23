@@ -435,7 +435,7 @@ ___
 |-|-|-|
 |[Glaive](#polearms-and-spears)|unwieldy, bleeding, cripple||
 |[Halberd](#polearms-and-spears)|unwieldy, heavy, bleeding, cripple|grapple, sunder|
-|[Venetian](#polearms-and-spears) Hammer|unwieldy, heavy|grapple, sunder|
+|[Venetian](#polearms-and-spears) Hammer|unwieldy, heavy, cripple|grapple, sunder|
 |[Long axe](#polearms-and-spears)|unwieldy, heavy, cripple, bleeding||
 
  **Glaive**: A blade of at least one foot at the end of a long haft. This category includes the glaive, palma, naginata, bardiche and other weapons.

@@ -9,6 +9,7 @@ Combat is central to many narrative genres and styles of play. This chapter codi
         - [Attack Bonuses](#attack-bonuses)
         - [HiT (Hit Threshold)](#hit-hit-threshold)
     - [Area of effect attacks](#area-of-effect-attacks)
+        - [Area of effect and squares](#area-of-effect-and-squares)
     - [Attacks of influence](#attacks-of-influence)
         - [Save thresholds](#save-thresholds)
         - [Save Bonuses, one for each stat](#save-bonuses-one-for-each-stat)
@@ -115,6 +116,10 @@ The calculations for attack thresholds are found in [" NAP and SAP, NAT and SAT"
 ___
 ### Area of effect attacks
 Area of effect attacks are made against a given area and generally affect all, or most of the entities and potentially objects within that area. A ["Elemental Cone"](06-abilities.md#cone) or ["Forest of Flame"](08-spell-list.md#forest-of-flame) are examples of area of effect attacks, although an avalanche or a tsunami can also be seen as area of effect attack. Entities caught within an area of effect attack must succeed on a [saving throw](02-base-rules.md#saving-throws) vs the attack's save threshold or suffer the full effects of the attack. Sometimes, upon a successful save it still suffers some of the effects. It is possible for an area of effect attack to only target the square occupied by a single entity.
+
+___
+#### Area of effect and squares
+The game generally divides space into 5ft square (or occasionally hexes). Sometimes a square is only partly affected by an area of effect attack (eg on the edge of a circle, or a diagonal line). In this case, if an effect covers more than half of the area of the square, the whole square is considered to be affected by the effect, otherwise it is considered as unaffected.
 
 ___
 ### Attacks of influence

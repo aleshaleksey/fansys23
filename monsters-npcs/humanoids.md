@@ -547,7 +547,7 @@ Travelling over dangerous terrain, will use brigandine (HiT: 17/16/13)
 |Proficiencies|||"Calligraphy" + 2 other kits (or languages), 2 languages, 2 weapons|
 |Skills|||"Spellworking" +5, "academics" +5 and +4 in 2 knowledge, +3 in other 4, "Observe" +3, 1 rank in another 4|
 
-Mages in human society are generally those who have studied spellcraft for decades to unearth and fathom its secrets. A witch who lives at the edge of a remote village, or a court wizard in the capital are probably both mages, albeit with somewhat different specialisations. Some mages learn ["Least Heal"](../08-spell-list.md#least-heal) and ["Cure"](../08-spell-list.md#cure) instead of "Lesser Veil" and "Wind Walk". (For a battle mage see the [Magic Knight](#human-magic-knight-level-9) stat block)
+Mages in human society are generally those who have studied spellworking for decades to unearth and fathom its secrets. A witch who lives at the edge of a remote village, or a court wizard in the capital are probably both mages, albeit with somewhat different specialisations. Some mages learn ["Least Heal"](../08-spell-list.md#least-heal) and ["Cure"](../08-spell-list.md#cure) instead of "Lesser Veil" and "Wind Walk". (For a battle mage see the [Magic Knight](#human-magic-knight-level-9) stat block)
 
 Mages often prefer to avoid combat and situations that lead to severe injury or death, although magic duels may be a different matter entirely.
 
@@ -848,7 +848,7 @@ Wears a light cuirass.
 |Skills|||Usually +5 to "perform", +7 to three knowledges, +9 to "spellworking", +4 to "acrobatics" and +8 to "stealth", "navigate" +5|
 |Loot|||Usually some small trinket of sentimental value and the clothes on their back|
 
-This represents an elf who has devoted several centuries to learning spellcraft.
+This represents an elf who has devoted several centuries to learning spellworking.
 
 An elvish mage will generally leave the scene as soon as it senses that a fight might be inevitable. However, they will defend themselves, their apprentices and their brethren fiercely. In those cases they will use communication magic to warn allies, before using appropriate magics. Elven mages are generally weary for counter-spelling mages.
 

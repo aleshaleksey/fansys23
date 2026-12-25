@@ -221,9 +221,9 @@ ___
    - Expend the requisite material cost for each day of work.
    - Expend the time.
    - Expend MP dice and potentially HP.
-6. Roll spellcraft, with appropriate modifiers. On success the item is enchanted/imbued. On a failure it is not, and the time is wasted. Upon catastrophic failure bad things happen.
+6. Roll spellworking, with appropriate modifiers. On success the item is enchanted/imbued. On a failure it is not, and the time is wasted. Upon catastrophic failure bad things happen.
 
-The spellcraft roll must be performed by a character proficient in spellworking, who has sufficient MP dice to perform the deed. The assistants must also be proficient in spellworking. The character providing the spell/ability to be enchanted/imbued into the item need not be the main enchanter, nor do they need to be one of the assistants, nor do they even need to be proficient in spellworking.
+The spellworking roll must be performed by a character proficient in spellworking, who has sufficient MP dice to perform the deed. The assistants must also be proficient in spellworking. The character providing the spell/ability to be enchanted/imbued into the item need not be the main enchanter, nor do they need to be one of the assistants, nor do they even need to be proficient in spellworking.
 
 As with crafting, the time need not be spent in one block. A working day is considered to be 10 hours and can be broken up into any configuration of 2 hour blocks that the group deems appropriate.
 
@@ -284,11 +284,11 @@ An ability is considered to be equivalent to a spell for imbuing and enchanting.
 
 ___
 ### Threshold for Enchanting, Imbuing and Alchemy
-The base threshold (spellcraft) for enchanting an item (single use) with a spell, or an individual effect within a spell is:
+The base threshold (spellworking) for enchanting an item (single use) with a spell, or an individual effect within a spell is:
 
 **[8 + (2 x level of the spell)]**
 
-The base threshold (spellcraft) for imbuing an item (single use) with a spell, or an individual effect within a spell is:
+The base threshold (spellworking) for imbuing an item (single use) with a spell, or an individual effect within a spell is:
 
 **[10 + (2 x level of the spell)]**
 

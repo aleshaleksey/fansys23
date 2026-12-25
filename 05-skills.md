@@ -755,7 +755,7 @@ While 'Knowledge:Arcana" deals with theory, this is the practical application of
 - **Edit enchantment**
   - **Alter element**: Change the element of an existing effect to a different element.
   - **Alter conditions**: Change the triggering or safety condition of the enchantment.
-  - **Alter effect**: Alter the effect. NB: Threshold is [creator's [Sup] roll + 10].
+  - **Alter effect**: Alter the effect. NB: Threshold is [creator's spell threshold (WIS or INT) + minimum MP casting cost of the spell].
 - **Imbue**: This is covered in the "crafting" section, and basically uses pathfinder rules.
 - **Disimbue**: Disimbue an enchantment, dissipating the energy.
   - **Special**: If you fail this roll by less than 5 but roll snake eyes, the energy is released in a catastrophic cascade dealing [threshold] x d6 "light"[Sup] damage to everything within [threshold] x 5ft of the source.

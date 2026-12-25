@@ -750,13 +750,12 @@ ___
   - [Regrowth](08-spell-list.md#regrowth)
   - [Spirit Restoration](08-spell-list.md#spirit-restoration)
 - Fix oopsie in [Ensnare](08-spell-list.md#ensnare) - restrained and the plants can now be flat.
-
-### Skills
-- Adjust thresholds for [Knowledge: Arcana](05-skills.md#knowledge) and [Track](05-skills.md#track) to make them make a bit more sense.
-
-### Spells
 - Tweak [Global dispelling rules](07-magic-and-spellcasting.md#breaking-global-spells-and-curses) to make the rules clearer and more workable.
 - Tweak [Promise](08-spell-list.md#promise) to make caster aware of it being broken.
 - Tweak [Mirage](08-spell-list.md#mirage) to allow tactile illusions at higher levels.
 - Add [Figment](08-spell-list.md#figment), which is a lower level "Mirage" spell.
 - Fix MP costs on [Greater Freedom](08-spell-list.md#greater-freedom).
+
+### Skills
+- Adjust thresholds for [Knowledge: Arcana](05-skills.md#knowledge) and [Track](05-skills.md#track) to make them make a bit more sense.
+- Adjust [Knowledge: Arcana](05-skills.md#spellworking) modification threshold to be a little bit more balanced.

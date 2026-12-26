@@ -2066,7 +2066,7 @@ ___
 
 **Special**: This applies only for rolls made when touching the ground, or below ground level. As well as for knowledge of things that belong on and below the ground.
 
-**Global**: The caster grants the blessing of the earth to a locus. Within 100ft of that spot rolls made by entities that are not hostile to the caster receive this blessing. For every 2MP dice above 6 the radius of the spell increases by 100ft, or the duration increases by a week.
+**Global**: The caster grants the guidance of the earth to a locus. Within 100ft of that spot rolls made by entities that are not hostile to the caster receive this blessing. For every 2MP dice above 6 the radius of the spell increases by 100ft, or the duration increases by a week.
 
 ___
 ### Guidance of the Winds
@@ -2089,7 +2089,7 @@ ___
 
 **Special**: This applies only for rolls made above ground/water level and knowledge of things that belong above ground.
 
-**Global**: The caster grants the blessing of the winds to a locus. Within 100ft of that spot rolls made by entities that are not hostile to the caster receive this blessing. For every 2MP dice above 6 the radius of the spell increases by 100ft, or the duration increases by a week.
+**Global**: The caster grants the guidance of the winds to a locus. Within 100ft of that spot rolls made by entities that are not hostile to the caster receive this blessing. For every 2MP dice above 6 the radius of the spell increases by 100ft, or the duration increases by a week.
 
 ___
 ### Illusory Self

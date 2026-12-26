@@ -2342,7 +2342,7 @@ ___
 
 **Prerequisite**:
 
-- The character must have "[Spellcasting: Local VII](#spellcasting-local) of the appropriate category" or (["Spellcasting: Global VII"](#spellcasting-global) AND "Spellcasting: Local I" of the appropriate category)
+- The character must have "[Spellcasting: Local VII](#spellcasting-local) of the appropriate category" or ["Spellcasting: Global VII"](#spellcasting-global) AND "Spellcasting: Local I" of the appropriate category.
 - Their [character level / 2] (rounded up) is equal to, or higher than, the minimum MP dice cost of the spell. So for "Realm of Flame" (cost 10), the minimum level is 19. For ["Greater Domain"](08-spell-list.md#greater-domain) (cost 8), the minimum level is 15. See the table below.
 - A character must know at least one spell of the previous MP dice cost level. So to learn "Greater Domain" (cost 8), a character must know at least one spell of a minimum MP dice cost of 7.
 - Spells of minimum dice cost of 8-10 are generally learned with the ["High Arcana"](#high-arcana) ability.
@@ -2404,6 +2404,7 @@ There are several forms of spellcasting in this category, but they all have simi
 **Special**:
 
 - Each time a character wishes to learn a new category of local magic, they must take it as a separate ability.
+- To cast a spell of a given base MP cost locally, the caster must possess the "Spellcasting: Local" ability corresponding to at least one of the spell's elements and level.
 - Each type of local magic also covers some global spells. As long a character has "Spellcasting: Global I" and the requisite level of local spellcasting of the type, they can cast global spells of that type and level.
 - In order to get the next level of a type of local magic, a character must have the previous one. So if a character wishes to learn "Spellcasting: Nature III", they must have "Spellcasting: Nature II", which requires having "Spellcasting: Nature I".
 - A spellcaster can never cast a spell with a minimum local (or local equivalent) MP dice cost higher than half of their level rounded up. So a level 13 character cannot cast a spell with a minimum MP dice cost of 8, 9, or 10.
@@ -2412,6 +2413,10 @@ There are several forms of spellcasting in this category, but they all have simi
   - Their [character level / 2] (rounded up) is equal to, or higher than, the minimum MP dice cost of the spell. So for "Realm of Flame" (cost 10), the minimum level is 19. For ["Greater Domain"](08-spell-list.md#greater-domain) (cost 8), the minimum level is 15. See the "Minimum levels for higher level spells" table below.
   - A character must know at least one spell of the previous MP dice cost level. So to learn "Greater Domain" (cost 8), a character must know at least one spell of a minimum MP dice cost of 7.
   - Spells of minimum dice cost of 8-10 are generally learned with the ["High Arcana"](#high-arcana) ability.
+
+**Limitations**:
+- "Spellcasting: Local" does not allow a character to cast known spells globally.
+- Possessing "Spellcasting: Global" alone does not permit local casting.
 
 **Local Spellcasting table**:
 
@@ -2423,7 +2428,7 @@ There are several forms of spellcasting in this category, but they all have simi
 |IV|4|12|7|
 |V|5|16|9|
 |VI|6|20|11|
-|VII|7+|24|13|
+|VII|7|24|13|
 
 ___
 #### Spellcasting: Global
@@ -2438,6 +2443,8 @@ So for example, to cast global 7th level Nature magic, a character must have eit
 **Casting time and cost**: Global spells take at least an hour to cast, but more often the casting time is measured in days or weeks. Thus the MP dice cost is measured in "dice per day". A global casting of a spell can either cost x2 or x4 the number of MP dice of the local spell.
 
 **Special**: For spells of MP dice cost 8 and above, the same rules as for higher local spells apply. The only change is that the minimum level for using these spells is calculated in accordance to the theoretical local casting cost of the spell (even if it cannot be cast locally).
+
+**Limitation**: The ability "Spellcasting: Global" does not allow a character to cast the spell locally, for that it must have the requisite level of "Spellcasting: Local" for the specific spellcasting type.
 
 **Global Spellcasting table**:
 

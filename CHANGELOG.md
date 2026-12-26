@@ -740,6 +740,7 @@ ___
 - [Elementalism](06-abilities.md#elementalism-elemental-blast): Add "necrotic" "element" (not an element, but close enough).
 - [Debilitating Strike](06-abilities.md#debilitating-strike): Now follows general rules (save at the start of each turn to end).
 - [Bind Familiar](06-abilities.md#bind-familiar-i-iv): Amended clause that explains how familiar's ability/resistance works.
+- [Spellcasting](06-abilities.md#spellcasting) - fix wording to make proper limitations.
 
 ### Spells
 - Added healing descriptor to:

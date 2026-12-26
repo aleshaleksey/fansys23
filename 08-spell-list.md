@@ -3427,14 +3427,15 @@ ___
 |Limitation|If the canvas within the locket is destroyed, the spell is broken|
 |Save|CHA|
 
-**Description**: The caster places a seal on part of the target's essence, hence stopping it from using a skill or ability. The caster specifies a skill or ability (for example, "Divine Strike" or "Acrobatics"). If the target does not succeed a CHA save vs the caster's Threshold, it cannot use that skill/ability for the duration of the spell.
+**Description**: The caster places a seal on part of the target's essence, hence stopping it from using a trait, skill or ability. The caster specifies a skill or ability (for example, "Divine Strike" or "Acrobatics"). If the target does not succeed a CHA save vs the caster's Threshold, it cannot use that skill/ability for the duration of the spell.
 
 - If a skill is lost, the target can still make rolls, however it is treated as having zero ranks and no [base] in the skill.
 - If an ability is lost, the target cannot use it. If the ability has several levels or parts, the top five levels/parts of the ability are sealed.
+- If a trait is lost, the benefits, effects or penalties that it brings no longer apply to the target.
 
 **Special**:
 
-- The spell can be cast multiple times on the same target specifying the same skill/ability or a different one. If the same ability is targeted, the next level down is lost. Thus if "Isolate Essence" is cast 3 times on a target with "Greater Manoeuvre III", each time specifying "Greater Manoeuvre", the target may lose all three levels of the ability for the duration. Specifying the same ability more times than the ability has levels simply wastes the spell.
+- The spell can be cast multiple times on the same target specifying the same trait/skill/ability or a different one. If the same ability is targeted, the next level down is lost. Thus if "Isolate Essence" is cast 3 times on a target with "Greater Manoeuvre III", each time specifying "Greater Manoeuvre", the target may lose all three levels of the ability for the duration. Specifying the same ability more times than the ability has levels simply wastes the spell.
 
 **Limitation**:
 

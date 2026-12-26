@@ -2833,6 +2833,7 @@ ___
 |Range|close (close)|-1
 |Duration|12 minutes (special)|
 |Components|incantation,kinetic|-1
+|Focus|Astral Focus: An object of small size or smaller of the caster's choice that will become the anchor|
 |Focus|`-` (a cup of clean meltwater, a handful of black earth, a bottle of spring air, a burning candle of wax gathered in summer)|
 |Material|`-` (1HP worth of the creator's blood)|-2
 |Limitation||
@@ -2844,10 +2845,11 @@ If the spell is cast using the element of "air" or "fire", the domain is open an
 
 If the spell is cast using the element of "earth" or "water" it is unlit and completely enclosed.
 
-The space is cut off from reality and imperceptible from the material world. Likewise, outside realms are imperceptible and inaccessible from the domain (with a few exceptions). The caster is aware of the presence and count of other entities in their domain, though their location and nature is not revealed.
+The space is cut off from reality and imperceptible from the material world, although it is accessible by certain means (see below). Likewise, outside realms are imperceptible and inaccessible from the domain (with a few exceptions). The caster is aware of the presence and count of other entities in their domain, though their location and nature is not revealed.
 
 This space can only be accessed by either a secret path, by using ["Otherworld Step"](#otherworld-step), or by entities with a cosmic speed.
 
+- When the spell is cast, a secret path is created between the domain and the "astral focus" used in the casting of the spell.
 - The caster knows and can follow the secret path to enter this realm (takes 2 rounds regardless of move speed). Entities that follow the caster may make a "navigate" roll vs the caster's threshold in order to learn the secret path.
 - Only entities that know the location of the domain can enter it via "Otherworld Step".
 - Entities with a cosmic speed can find the domain with a Threshold=30 ["navigate"](05-skills.md#navigate) roll.

@@ -756,6 +756,7 @@ ___
 - Tweak [Mirage](08-spell-list.md#mirage) to allow tactile illusions at higher levels.
 - Add [Figment](08-spell-list.md#figment), which is a lower level "Mirage" spell.
 - Fix MP costs on [Greater Freedom](08-spell-list.md#greater-freedom).
+- Adjust [Lesser Domain spell](08-spell-list.md#lesser-domain) to have the secret path connect to the caster's "astral anchor".
 
 ### Skills
 - Adjust thresholds for [Knowledge: Arcana](05-skills.md#knowledge) and [Track](05-skills.md#track) to make them make a bit more sense.

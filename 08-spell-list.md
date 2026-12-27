@@ -2877,7 +2877,7 @@ When the spell ends, the remaining entities within it find themselves at the poi
 ___
 ### Lesser Freedom
 
-|Name|Freedom [Air, Spring, Water]|
+|Name|Lesser Freedom [Air, Spring, Water]|
 |-|-|
 |Scope|local (global)|
 |MP Dice|4 (8)|

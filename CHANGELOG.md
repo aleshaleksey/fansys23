@@ -734,6 +734,7 @@ ___
 - Add a bit more details for a couple of none-adventuring commodities to [Equipment and Economy](12-equipment-economy.md).
 - Add barding to [armour](11-weapons-armour.md#armour) and [economy](12-equipment-economy.md#armour).
 - Fix [Venetian hammer](11-weapons-armour.md#pole-arms).
+- Cross references rules a bit better (also make flight restrictions a little less tiresome for shields.)
 
 ### Abilities
 - [Bard Song](06-abilities.md#bard-song-i-iv) is strengthened a little (roll advantage is obtained one level lower).

@@ -1173,7 +1173,7 @@ When a character first gains the "elementalism" ability for an element, they cho
 
 A character then picks one of the following two forms:
 
-- Touch
+- Touch (+ COne)
 - Blast (+ Cone)
 
 Subsequently, when a character gains the "elementalism" ability again, they may either pick additional ["forms"](#forms) and ["effects"](#effects) for an elementalism they already possess, or begin again with a new [element](#elements). The "elementalism" ability can be taken any number of times, as long as prerequisites are met.
@@ -1319,7 +1319,10 @@ This is an intensification of the usual "touch". The dice size used for your [el
 
 **Action**: As elemental touch.
 
-**Special**: The enhancement of "touch" also affects "sweep", but not "aura" or "cone".
+**Special**:
+
+- The enhancement of "touch" also affects "sweep", but not "aura" or "cone".
+- All characters that can use the Touch Form, can also use the "Cone" form.
 
 ___
 #### Sweep

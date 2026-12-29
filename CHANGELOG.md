@@ -741,6 +741,7 @@ ___
 - [Debilitating Strike](06-abilities.md#debilitating-strike): Now follows general rules (save at the start of each turn to end).
 - [Bind Familiar](06-abilities.md#bind-familiar-i-iv): Amended clause that explains how familiar's ability/resistance works.
 - [Spellcasting](06-abilities.md#spellcasting) - fix wording to make proper limitations.
+- [Elementalism: Touch](06-abilities.md#touch-elemental-touch) - now includes cone form (symmetrical with blast).
 
 ### Spells
 - Added healing descriptor to:

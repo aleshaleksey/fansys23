@@ -764,6 +764,7 @@ ___
 - Fix MP costs on [Greater Freedom](08-spell-list.md#greater-freedom).
 - Adjust [Lesser Domain spell](08-spell-list.md#lesser-domain) to have the secret path connect to the caster's "astral anchor".
 - Adjust [Isolate Essence](08-spell-list.md#isolate-essence) to be able to seal traits.
+- Add the "Type" column in the spells field.
 
 ### Skills
 - Adjust thresholds for [Knowledge: Arcana](05-skills.md#knowledge) and [Track](05-skills.md#track) to make them make a bit more sense.

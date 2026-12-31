@@ -206,6 +206,7 @@ ___
 
 |Name|Compass [Nature, Travel]|
 |-|-|
+|Type(s)|Nature, Kinetic|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq|
@@ -222,6 +223,7 @@ ___
 
 |Name|Deafen [Curse]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 entity|
@@ -240,6 +242,7 @@ ___
 
 |Name|Down [Autumn, Earth]|
 |-|-|
+|Type(s)|Earth, Incantation|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 entity|
@@ -257,6 +260,7 @@ ___
 
 |Name|Hide [Nature, Air]|
 |-|-|
+|Type(s)|Air, Kinetic, Nature|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 entity|
@@ -275,6 +279,7 @@ ___
 
 |Name|Ignition [Fire, Destruction, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq|
@@ -292,6 +297,7 @@ ___
 
 |Name|Least Anemancy [Air, Spiritual]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq of air, or a single elemental[air]|
@@ -317,6 +323,7 @@ ___
 
 |Name|Least Blast [Air, Destruction]|
 |-|-|
+|Type(s)|Air|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 entity or 1 object in range|
@@ -335,6 +342,7 @@ ___
 
 |Name|Least Freeze [Destruction, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq|
@@ -352,6 +360,7 @@ ___
 
 |Name|Least Geomancy [Autumn, Earth, Spiritual]|
 |-|-|
+|Type(s)|Earth, Incantation|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq of earth, or a single elemental[earth]|
@@ -375,6 +384,7 @@ ___
 
 |Name|Least Hydromancy [Spiritual, Water, Winter]|
 |-|-|
+|Type(s)|Incantation, Water|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq of water or ice, or a single elemental[water]|
@@ -398,6 +408,7 @@ ___
 
 |Name|Least Pyromancy [Fire, Summer, Spiritual]|
 |-|-|
+|Type(s)|Fire, Incantation|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|A fire in a single square, or a single elemental[fire]|
@@ -422,6 +433,7 @@ ___
 
 |Name|Least Shroud [Air, Light, Nature, Spirit, Travel]|
 |-|-|
+|Type(s)|Air, Kinetic, Nature|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 object within a 5ft cube or 1 entity|
@@ -442,6 +454,7 @@ ___
 
 |Name|Least Spike [Destruction, Earth]|
 |-|-|
+|Type(s)|Earth, Incantation|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|5ft radius, centred on caster|+2
@@ -460,6 +473,7 @@ ___
 
 |Name|Least Ward [Barrier, Divine, Earth, Mortal, Nature, Spiritual]|
 |-|-|
+|Type(s)|Earth, Incantation, Nature|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|A 10ft cube|
@@ -478,6 +492,7 @@ ___
 
 |Name|Least Warmth [Fire, Travel, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|5ft radius round a square in range| + 2
@@ -495,6 +510,7 @@ ___
 
 |Name|Mist [Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|5ft radius centred on a square in range|
@@ -512,6 +528,7 @@ ___
 
 |Name|Silent [Nature, Air]|
 |-|-|
+|Type(s)|Air, Kinetic, Nature|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1 object within a 5ft cube or 1 entity|
@@ -530,6 +547,7 @@ ___
 
 |Name|Sour [Nature]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|Local|
 |MP Dice|0|
 |Target(s)|5ft radius centred on a square in range| (+2)
@@ -546,6 +564,7 @@ ___
 
 |Name|Message [Air, Spring, Spirit]|
 |-|-|
+|Type(s)|Air, Kinetic|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|1sq or 1 entity|
@@ -565,6 +584,7 @@ ___
 
 |Name|Witch's Candle [Light, Fire, Kinetic]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local|
 |MP Dice|0|
 |Target(s)|Self|
@@ -584,6 +604,7 @@ ____
 
 |Name| Bear's Claws [Autumn, Earth, Nature, Travel]|
 |-|-|
+|Type(s)|Earth, Incantation, Nature|
 |Scope|local|
 |MP Dice|1+|
 |Target(s)|1 entity+|
@@ -602,6 +623,7 @@ ___
 
 |Name|Beast Speech [Nature, Air]|
 |-|-|
+|Type(s)|Air, Nature|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1 entity (100ft radius)|
@@ -623,6 +645,7 @@ ___
 
 |Name|Winter's Touch [Mortal, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1+ entity|
@@ -650,6 +673,7 @@ ___
 
 |Name|Enflame [Fire, Mortal, Summer]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity|
@@ -676,6 +700,7 @@ ___
 
 |Name|Ensnare [Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|10ft radius centred on a square (200ft)| +3
@@ -700,6 +725,7 @@ ___
 
 |Name|Fade [Air, Nature, Spirit]|
 |-|-|
+|Type(s)|Air, Nature|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity|
@@ -721,7 +747,7 @@ ___
 
 |Name|Foxfire [Fire, Spirit, Summer]|
 |-|-|
-|-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|5ft radius centred on a sq (100ft)|+1
@@ -742,6 +768,7 @@ ___
 
 |Name|Gnomes' Mercy [Autumn, Earth, Spirit, Travel]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity or an object up to 5x5x5ft|
@@ -761,6 +788,7 @@ ___
 
 |Name|Headwind [Air, Spring]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|20ft, 60 degree cone centred on the caster (100ft sphere)|+1
@@ -782,6 +810,7 @@ ___
 
 |Name|Least Flare [Air, Light, Fire, Spring, Summer]|
 |-|-|
+|Type(s)|Air, Fire|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1 target no larger than "small"|-1
@@ -807,6 +836,7 @@ ____
 
 |Name|Least Heal [Divine, Healing, Nature, Spring]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity|
@@ -826,8 +856,9 @@ ____
 ___
 ### Lesser Illusory Self
 
-|Name|Lesser Illusory Self [Air, Illusion, Kinetic, Spring, Water, Winter]|
+|Name|Lesser Illusory Self [Air, Illusion, Spring, Water, Winter]|
 |-|-|
+|Type(s)|Air, Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1 entity|
@@ -857,6 +888,7 @@ ___
 
 |Name|Figment [Air, Spiritual, Spring, Water, Winter]|
 |-|-|
+|Type(s)|Air, Kinetic, Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|10ft radius|3
@@ -892,6 +924,7 @@ ___
 
 |Name|Least Vengeance [Curse, Destruction, Fire, Ice, Summer, Winter]|
 |-|-|
+|Type(s)|Fire, Incantation, Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity|
@@ -918,6 +951,7 @@ ___
 
 |Name|Least Weather Control [Air, Nature, Water]|
 |-|-|
+|Type(s)|Air, Nature, Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|20ft radius|+4
@@ -941,6 +975,7 @@ ___
 
 |Name|Sense Spell [Air, Earth, Fire, Water, Spirit]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity|
@@ -962,6 +997,7 @@ ___
 
 |Name|Shape Earth [Autumn, Earth, Nature, Travel]|
 |-|-|
+|Type(s)|Earth, Kinetic, Nature|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|rock or ground within a 10ft radius of a sq (200ft)| +3
@@ -988,6 +1024,7 @@ ___
 
 |Name|Spirits' Secret [Air, Spirit]|
 |-|-|
+|Type(s)|Air, Kinetic|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1 entity|
@@ -1026,6 +1063,7 @@ ___
 
 |Name|Summon Beast [Beast, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1sq (1sq)|
@@ -1059,6 +1097,7 @@ ___
 
 |Name|Tailwind [Air, Spirit, Travel]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1 entity|
@@ -1080,6 +1119,7 @@ ___
 
 |Name|Water Snake [Spiritual, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local|
 |MP Dice|1|
 |Target(s)|1 entity or sq|
@@ -1107,6 +1147,7 @@ ___
 
 |Name|Winter's Touch [Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|1 (2)|
 |Target(s)|1+ entity/sq (100ft per 3MP)|
@@ -1136,6 +1177,7 @@ ___
 
 |Name|Call Ailment [Curse, Destruction, Nature]|
 |-|-|
+|Type(s)|Kinetic, Nature|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity (100ft radius)|
@@ -1162,6 +1204,7 @@ ___
 
 |Name|Dusk [Autumn, Curse, Earth, Profane, Water, Winter]|
 |-|-|
+|Type(s)|Earth, Water|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 target no greater than "large"|+1
@@ -1188,6 +1231,7 @@ ___
 
 |Name|Earthen Hand [Autumn, Earth]|
 |-|-|
+|Type(s)|Earth, Kinetic|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1sq|
@@ -1224,6 +1268,7 @@ ___
 
 |Name|Glide [Air, Travel]|
 |-|-|
+|Type(s)|Air, Kinetic|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|2 entities or an object no bigger than 15 x 15 x 15ft (200ft)|+1
@@ -1253,6 +1298,7 @@ ___
 
 |Name|Harvest [Curse, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|5ft radius centred on a sq (100ft)|+1
@@ -1279,6 +1325,7 @@ ___
 
 |Name|Least Rest [Divine, Earth, Healing, Nature, Winter]|
 |-|-|
+|Type(s)|Earth, Nature|
 |Scope|local|
 |MP Dice|2|
 |Target(s)|1 entity|
@@ -1302,6 +1349,7 @@ ___
 
 |Name|Least Transformation [Curse, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity|
@@ -1333,6 +1381,7 @@ ___
 
 |Name|Lesser Veil [Air, Curse]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity or an object no more than 5x5x5ft (100ft)|
@@ -1358,6 +1407,7 @@ ___
 
 |Name|Lesser Xenophonia [Air]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity (120ft)|
@@ -1383,6 +1433,7 @@ ___
 
 |Name|Meadow of Flame [Fire, Destruction, Summer]|
 |-|-|
+|Type(s)|Fire, Incantation|
 |Scope|local|
 |MP Dice|2|
 |Target(s)|25ft radius centred on a square, 10ft height|+4
@@ -1408,6 +1459,7 @@ ___
 
 |Name|Natural Xenophonia [Nature]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity (120ft)|
@@ -1434,6 +1486,7 @@ ___
 
 |Name|Promise [Curse, Global]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|(1 entity)|
@@ -1485,6 +1538,7 @@ ___
 
 |Name|Silence [Curse, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity or 10 ft radius centred on a square (100ft)|+1
@@ -1505,6 +1559,7 @@ ___
 
 |Name|Summon Flame Sprite [Fire, Spiritual, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1sq (1sq)|
@@ -1539,6 +1594,7 @@ ___
 
 |Name|Summon gnome [Autumn, Earth, Spiritual]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1sq (1sq)|
@@ -1567,8 +1623,9 @@ ___
 ___
 ### Summon Water Sprite
 
-|Name|Summon Water Sprite [water, Spiritual]|
+|Name|Summon Water Sprite [Water, Spiritual]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1sq (1sq)|
@@ -1599,6 +1656,7 @@ ___
 
 |Name|Summon Wind Sprite [Air, Spiritual]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1sq (1sq)|
@@ -1629,6 +1687,7 @@ ____
 
 |Name|Trace Secret Path [Nature, Air, Fire, Water, Earth, Spirit]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Incantation, Nature, Water|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|1 entity|
@@ -1662,6 +1721,7 @@ ___
 
 |Name|Warmth [Fire, Summer, Travel]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|20ft radius round a square in range (400ft)|+6
@@ -1687,6 +1747,7 @@ ___
 
 |Name|Warded Ground [Barrier, Earth, Ground]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|2 (4)|
 |Target(s)|ground within a 30ft radius (400ft)|+4 (Ground only)
@@ -1714,6 +1775,7 @@ ___
 
 |Name|Wind Step [Air, Travel]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|Local|
 |MP Dice|2+|
 |Target(s)|1 entity|
@@ -1748,6 +1810,7 @@ ___
 ### Animate/Control Dead
 |Name|Animate Dead [Curse, Profane]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1sq (1sq)|
@@ -1781,6 +1844,7 @@ ___
 
 |Name|Animate Plant [Mortal, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1sq (1sq)|
@@ -1810,6 +1874,7 @@ ___
 
 |Name|Blade Ward [Autumn, Earth, Barrier]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|3 (6)| 
 |Target(s)|1 entity|
@@ -1837,6 +1902,7 @@ ___
 
 |Name|Blessing of the Fates [Divine, Kinetic]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local|
 |MP Dice|3|
 |Target(s)|1 entity|
@@ -1871,6 +1937,7 @@ ___
 
 |Name|Command Mortal [mortal, fire]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local|
 |MP Dice|3|
 |Target(s)|1 entity|
@@ -1901,6 +1968,7 @@ ___
 
 |Name|Cure [Divine, Healing, Nature]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|local|
 |MP Dice|3|
 |Target(s)|1 entity|
@@ -1922,6 +1990,7 @@ ___
 
 |Name|Earth Ward [Barrier, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity/15ft (200ft)|+6
@@ -1955,8 +2024,9 @@ ___
 ___
 ### Fairy Shelter
 
-|Name|Fairy Shelter [Nature, Kinetic, Spirit]|
+|Name|Fairy Shelter [Nature, Spirit]|
 |-|-|
+|Type(s)|Kinetic, Nature|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|Up to 6 entities, no larger than "huge"|+9
@@ -1989,6 +2059,7 @@ ___
 
 |Name|Fire Ward [Barrier, Fire, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity/10ft (200ft)|+4
@@ -2029,6 +2100,7 @@ ___
 
 |Name|Growth [Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity or an object that fits within a 5ft square (100ft)|
@@ -2050,6 +2122,7 @@ ___
 
 |Name|Guidance of the Earth [Autumn, Earth, Spirit]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity (100ft)|
@@ -2073,6 +2146,7 @@ ___
 
 |Name|Guidance of the Winds [Air, Spirit]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity (100ft)|
@@ -2096,6 +2170,7 @@ ___
 
 |Name|Illusory Self [Illusion, Kinetic, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity|
@@ -2127,6 +2202,7 @@ ___
 
 |Name|Least Curse [Curse, Destruction, Spirit]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity or item|
@@ -2171,6 +2247,7 @@ ___
 
 |Name|Melt [Fire, Spring, Summer, Destruction]|
 |-|-|
+|Type(s)|Incantation, Fire|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|4 objects occupying no more than a roughly 5ft cube each (50ft radius)|+3
@@ -2198,6 +2275,7 @@ ___
 
 |Name|Mole [Autumn, Earth, Nature, Travel]|
 |-|-|
+|Type(s)|Earth, Incantation, Nature|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 or more entities|
@@ -2220,6 +2298,7 @@ ___
 
 |Name|See Spell [Air, Earth, Fire, Water, Spirit]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity (1 locus of origin)|
@@ -2245,6 +2324,7 @@ ___
 
 |Name|Slumber [Air, Earth, Nature, Water, Spirit]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Water|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity|
@@ -2269,6 +2349,7 @@ ___
 ### Echo of Yesterday
 |Name|Echo [Air, Incantation, Spirit, Spring]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 object or entity|
@@ -2303,6 +2384,7 @@ ___
 
 |Name|Storm Ward [Air, Barrier, Spring]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity/15ft (300ft)|+6
@@ -2339,6 +2421,7 @@ ___
 
 |Name|Summer's Blade [Destruction, Fire, Summer]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local|
 |MP Dice|3|
 |Target(s)|1 entity or weapon|
@@ -2362,6 +2445,7 @@ ___
 
 |Name|Water Walk [Travel, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|Local (Global)|
 |MP Dice|3 (6)|
 |Target(s)|3 or more entities(300ft)|+4
@@ -2388,6 +2472,7 @@ ___
 
 |Name|Water Ward [Barrier, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|3 (6)|
 |Target(s)|1 entity/10ft (200ft)|+4
@@ -2423,6 +2508,7 @@ ___
 
 |Name|Wind Walk [Air, Nature, Travel]|
 |-|-|
+|Type(s)|Air, Incantation, Nature|
 |Scope|Local (Global)|
 |MP Dice|3 (6)|
 |Target(s)|1 or more entities|
@@ -2445,6 +2531,7 @@ ___
 
 |Name|Winter's Blade [Destruction, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local|
 |MP Dice|3|
 |Target(s)|1 entity or weapon|
@@ -2471,6 +2558,7 @@ ___
 
 |Name|Animate Golem [Autumn, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1sq (1sq)|
@@ -2498,6 +2586,7 @@ ___
 
 |Name|Aqueous Step [Travel, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|2 entities* (2 entities*)|+2
@@ -2524,6 +2613,7 @@ ___
 
 |Name|Balance of Seasons [Air, Earth, Fire, Water]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Incantation, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|20ft radius (400ft radius)|+8
@@ -2559,6 +2649,7 @@ ___
 
 |Name|Balance of Nature [Divine, Profane, Nature]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|20ft radius (400ft radius)|+8
@@ -2596,6 +2687,7 @@ ___
 
 |Name|Bestial Transformation [Curse, Mortal, Nature, Water]|
 |-|-|
+|Type(s)|Kinetic, Nature, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1 entity|
@@ -2623,6 +2715,7 @@ ___
 
 |Name|Control Fire [Fire, Summer, Spiritual]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|40ft radius, or a single elemental[fire] (800ft radius)|
@@ -2660,6 +2753,7 @@ ___
 
 |Name|Enchanted Ground [Autumn, Earth, Spirit]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|40ft radius, 15ft depth (800ft radius, 100ft depth)|+8
@@ -2691,6 +2785,7 @@ ___
 
 |Name|False Aura [Water, Spirit]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1 entity (120ft radius)|
@@ -2724,6 +2819,7 @@ If the detection spell is cast at a higher MP dice cost (level) than "False Aura
 
 |Name|Forbiddance [Barrier, Kinetic]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|20ft radius (400ft radius)| +4
@@ -2757,6 +2853,7 @@ ___
 
 |Name|Gift of the Fates [Divine, Kinetic]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local|
 |MP Dice|4|
 |Target(s)|1 entity|
@@ -2780,6 +2877,7 @@ ___
 
 |Name|Greater Xenophonia [Air]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|3 entities (360ft)|
@@ -2802,6 +2900,7 @@ ___
 
 |Name|Healing Seed [Earth, Healing, Life, Nature, Spring]|
 |-|-|
+|Type(s)|Earth, Nature|
 |Scope|local|
 |MP Dice|4|
 |Target(s)|1 entity|
@@ -2826,6 +2925,7 @@ ___
 
 |Name| Lesser Domain [Air, Fire, Water, Earth, Spirit]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|20ft radius (20ft radius)|+4
@@ -2879,6 +2979,7 @@ ___
 
 |Name|Lesser Freedom [Air, Spring, Water]|
 |-|-|
+|Type(s)|Air, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1 entity|
@@ -2900,6 +3001,7 @@ ___
 
 |Name|Least Storm [Air, Destruction, Nature]|
 |-|-|
+|Type(s)|Air, Nature|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|30ft radius centred on a square (600ft)|+8
@@ -2925,6 +3027,7 @@ ___
 
 |Name|Lesser Weather Control [Air, Nature, Water]|
 |-|-|
+|Type(s)|Air, Incantation, Nature, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|30ft radius centred on a square (600ft radius)|+6
@@ -2949,6 +3052,7 @@ ___
 
 |Name|Lesser Incarnate [Spiritual]|
 |-|-|
+|Type(s)|Kinetic|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1sq (1sq)|
@@ -2993,6 +3097,7 @@ ___
 
 |Name|Mirage [Spiritual, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|20ft radius (400ft)|8
@@ -3030,6 +3135,7 @@ ___
 
 |Name|Rejuvenate Land [Healing, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|30ft radius (600ft)| (+12)
@@ -3058,6 +3164,7 @@ ___
 
 |Name|Scry [Spirit, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1 entity or object|
@@ -3080,6 +3187,7 @@ ___
 
 |Name|Speak Through Flame [Fire, Spirit]|
 |-|-|
+|Type(s)|Fire, Incantation|
 |Scope|local|
 |MP Dice|4|
 |Target(s)|1 entity|
@@ -3106,6 +3214,7 @@ ___
 
 |Name|Summon Spirit [Spiritual]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|4 (8)|
 |Target(s)|1sq (1sq)|
@@ -3141,6 +3250,7 @@ ___
 
 |Name|Blessing of the Winds [Air, Spring]|
 |-|-|
+|Type(s)|Air|
 |Scope|local|
 |MP Dice|5|
 |Target(s)|1 entity+|
@@ -3164,6 +3274,7 @@ ___
 
 |Name|Dominate Mortal [Curse]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 entity|
@@ -3194,6 +3305,7 @@ ___
 
 |Name|Dream [Incantation, Spirit]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|global|
 |MP Dice|10|
 |Target(s)|1|
@@ -3219,8 +3331,9 @@ The target may make a CHA save to negate the effect of the spell, in which case 
 ___
 ### Flame Stride
 
-|Name|Flame Stride [Fire, Kinetic, Summer, Travel]|
+|Name|Flame Stride [Fire, Summer, Travel]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|2 entities* (2 entities*)|+2
@@ -3248,6 +3361,7 @@ ___
 
 |Name|Flare [Light, Fire, Kinetic, Summer]|
 |-|-|
+|Type(s)|Fire, Kinetic|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 target no larger than "gargantuan"|-1
@@ -3275,6 +3389,7 @@ ___
 
 |Name|Flawed Transmutation [Curse, Incantation]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 object (medium)|
@@ -3301,8 +3416,9 @@ ___
 ___
 ### Flood
 
-|Name|Lesser Flood [Autumn, Destruction, Kinetic, Nature, Water, Winter]|
+|Name|Lesser Flood [Autumn, Destruction, Nature, Water, Winter]|
 |-|-|
+|Type(s)|Kinetic, Nature, Water|
 |Scope|local (global)|
 |MP Dice|5 (20)|
 |Target(s)|50ft radius (or 100ft. 60 degree cone)| 11
@@ -3332,6 +3448,7 @@ ___
 
 |Name|Greater Fade [Air, Nature, Spirit]|
 |-|-|
+|Type(s)|Air, Nature|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 entity (120ft radius)|
@@ -3357,6 +3474,7 @@ ___
 
 |Name|Greater Fire Ward [Barrier, Fire, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|40ft radius (800ft radius)|+9
@@ -3388,8 +3506,9 @@ ___
 ___
 ### Heart Ward
 
-|Name|Heart Ward [Autumn, Fire, Incantation, Water]|
+|Name|Heart Ward [Autumn, Fire, Water]|
 |-|-|
+|Type(s)|Fire, Incantation, Water|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|6 entities|
@@ -3414,8 +3533,9 @@ ___
 ___
 ### Isolate Essence
 
-|Name|Isolate Essence [Curse, Kinetic, Spirit]|
+|Name|Isolate Essence [Curse, Spirit]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 entity|
@@ -3448,8 +3568,9 @@ ___
 ___
 ### Lesser Cosmic Seal
 
-|Name|Cosmic Seal [Air, Earth, Nature, Water, Barrier]|
+|Name|Cosmic Seal [Air, Earth, Fire, Nature, Water, Barrier]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Nature, Water|
 |Scope|local (global)|
 |MP Dice|5 (20)|
 |Target(s)|10ft radius (2 days + 5 hours per 4 MP dice)|+2
@@ -3479,6 +3600,7 @@ ___
 
 |Name|Pact [Curse, Incantation, Global]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|(2 entities)|+2
@@ -3511,6 +3633,7 @@ ___
 
 |Name|Plague [Kinetic, Nature, Curse]|
 |-|-|
+|Type(s)|Kinetic, Nature|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|3 entities (300ft radius)|
@@ -3537,6 +3660,7 @@ ___
 
 |Name|Revenant [Curse, Divine, Earth, Fire]|
 |-|-|
+|Type(s)|Earth, Fire|
 |Scope|(global)|
 |MP Dice|20|
 |Target(s)|1 entity|
@@ -3572,6 +3696,7 @@ ___
 
 |Name|Rift [Destruction, Earth]|
 |-|-|
+|Type(s)|Earth, Incantation|
 |Scope|local (global)|
 |MP Dice|5 (20)|
 |Target(s)|A spot on the ground, special (see below)|
@@ -3601,6 +3726,7 @@ ___
 
 |Name|Stone Ward [Autumn, Barrier, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1 entity|
@@ -3630,6 +3756,7 @@ ___
 
 |Name|Summon Fiend [Profane]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|5 (10)|
 |Target(s)|1sq (1sq)|
@@ -3661,8 +3788,9 @@ ___
 ___
 ### Summons
 
-|Name|Summons [Curse, Kinetic, Spirit, Travel]|
+|Name|Summons [Curse, Spirit, Travel]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|5+ (12)|
 |Target(s)|1 entity|
@@ -3692,8 +3820,9 @@ NB: This spell is experimental and may be unbalanced or unbalancing.
 ___
 ### Winter's Grasp
 
-|Name|Freeze [Curse, Incantation, Water, Winter]|
+|Name|Freeze [Curse, Water, Winter]|
 |-|-|
+|Type(s)|Incantation, Water|
 |Scope|local|
 |MP Dice|5|
 |Target(s)|1 entity+10ft radius|
@@ -3720,6 +3849,7 @@ ___
 
 |Name|Fairy Feast [Healing, Incantation, Nature, Spirit]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|global|
 |MP Dice|12 (special)|
 |Target(s)|120ft radius/No more than 101 medium, 47 large entities, or 9 larger entities|+15
@@ -3759,6 +3889,7 @@ ___
 
 |Name|False Regrowth [Autumn, Earth, Water, Winter]|
 |-|-|
+|Type(s)|Earth, Water|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|1 entity|
@@ -3786,6 +3917,7 @@ ___
 
 |Name|Forced Possession [Curse]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|1 entity|
@@ -3818,6 +3950,7 @@ ___
 
 |Name|Forest of Flame [Destruction, Fire, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|6 (24)|
 |Target(s)|40ft radius centred on a square, 60ft height (800ft, 100ft high)|+7
@@ -3843,6 +3976,7 @@ ___
 
 |Name|Greater Earth Ward [Barrier, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|6 (24)|
 |Target(s)|50ft (1000ft)|
@@ -3876,6 +4010,7 @@ ___
 
 |Name|Greater Freedom [Air, Spring, Water]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|1 entity|
@@ -3898,6 +4033,7 @@ ___
 
 |Name|Greater Storm Ward [Air, Barrier, Spring]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|6 (24)|
 |Target(s)|60ft radius (1200ft)| (10+7)
@@ -3938,6 +4074,7 @@ ___
 
 |Name|Great Water Ward [Barrier, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|6 (24)|
 |Target(s)|40ft (800ft)|
@@ -3978,8 +4115,9 @@ Unlike the local casting, entities that are "diseased"[natural] that enter the a
 ___
 ### Inner Voice
 
-|Name|Inner Voice [Kinetic, Water, Spirit]|
+|Name|Inner Voice [Water, Spirit]|
 |-|-|
+|Type(s)|Kinetic, Water|
 |Scope|local|
 |MP Dice|6|
 |Target(s)|45ft radius|
@@ -4012,6 +4150,7 @@ ___
 
 |Name|Legion of Dead [Curse, Profane]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|50ft radius (1000ft)| (+20) 
@@ -4046,8 +4185,9 @@ If the undead are not destroyed by the end of the spell, or the caster loses con
 ___
 ### Madness
 
-|Name|Madness [Curse, Fire, Kinetic, Spirit, Summer]|
+|Name|Madness [Curse, Fire, Spirit, Summer]|
 |-|-|
+|Type(s)|Fire, Incantation|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|50ft radius (1000ft radius)|
@@ -4078,6 +4218,7 @@ ___
 ### Metamorphosis/Rebirth
 |Name|Metamorphosis/Rebirth [Nature, Curse, Divine]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|1 mortal|
@@ -4140,8 +4281,9 @@ After 24 hours have passed, the life force from the consumption of the old body 
 ___
 ### Otherworld Step
 
-|Name|Otherworld Step [Air, Earth, Incantation, Fire, Kinetic, Travel, Water]|
+|Name|Otherworld Step [Air, Earth, Fire, Travel, Water]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Incantation, Kinetic, Water|
 |Scope|local(global)|
 |MP Dice|6 (12)|
 |Target(s)|7 entities (special)|+7/8/9
@@ -4186,8 +4328,9 @@ For the sake of mechanics, this is a "cosmic speed" effect.
 ___
 ### Razor Wind
 
-|Name|Razor Wind [Air, Destruction, Incantation]|
+|Name|Razor Wind [Air, Destruction]|
 |-|-|
+|Type(s)|Air, Incantation|
 |Scope|local|
 |MP Dice|6|
 |Target(s)|60ft, 90 degree cone, centred on the caster. The cone is planar.|+10
@@ -4206,8 +4349,9 @@ ___
 ___
 ### Spirit Restoration
 
-|Name|Spirit Restoration [Healing, Incantation, Nature, Spirit]|
+|Name|Spirit Restoration [Healing, Nature, Spirit]|
 |-|-|
+|Type(s)|Incantation, Nature|
 |Scope|local|(5 x 6 = 30)
 |MP Dice|6(special!)|
 |Target(s)|30ft|+6
@@ -4235,6 +4379,7 @@ ___
 
 |Name|Summon Angel [Divine]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)|1sq (1sq)|
@@ -4269,6 +4414,7 @@ ___
 
 |Name|Summon Elemental [Air, Earth, Fire, Nature, Water]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Nature, Water|
 |Scope|local (global)|
 |MP Dice|6 (12)|
 |Target(s)||
@@ -4312,8 +4458,9 @@ ___
 
 ### Create Secret Path
 
-|Name|Create Secret Path [Air, Earth, Fire, Incantation, Nature, Spirit, Water]|
+|Name|Create Secret Path [Air, Earth, Fire, Incantation, Nature, Water]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Incantation, Nature, Water|
 |Scope|global|
 |MP Dice|14|
 |Target(s)|2 points the caster knows|
@@ -4338,6 +4485,7 @@ ___
 
 |Name|Dream-Walk [Spirit]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|global|
 |MP Dice|14|
 |Target(s)|1|
@@ -4366,6 +4514,7 @@ ___
 
 |Name|Least Weather Control [Air, Nature]|
 |-|-|
+|Type(s)|Air, Nature|
 |Scope|local (global)|
 |MP Dice|7 (28)|
 |Target(s)|60ft radius (60 mile radius)|17
@@ -4391,6 +4540,7 @@ ___
 
 |Name|Incarnate [Divine, Profane]|
 |-|-|
+|Type(s)|-|
 |Scope|global|
 |MP Dice|14|
 |Target(s)|1 entity|
@@ -4433,6 +4583,7 @@ ___
 
 |Name|Memory Thief [Curse, Incantation, Spirit]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local|
 |MP Dice|7|
 |Target(s)|1 entity|
@@ -4470,6 +4621,7 @@ ___
 
 |Name|Meteoric Flight [Air, Fire, Travel]|
 |-|-|
+|Type(s)|Air, Fire|
 |Scope|local (global)|
 |MP Dice|7 (14)|
 |Target(s)|1 entity no larger than huge (20ft)|
@@ -4501,8 +4653,9 @@ The target cannot be restrained or immobilised by any means other than a higher 
 ___
 ### Portal
 
-|Name|Portal [Earth, Kinetic, Travel]|
+|Name|Portal [Earth, Travel]|
 |-|-|
+|Type(s)|Earth, Kinetic|
 |Scope|local (global)|
 |MP Dice|7 (14)|
 |Target(s)|20ft radius (20ft radius)|+4
@@ -4526,8 +4679,9 @@ For the sake of mechanics, this is a "blink speed" effect.
 ___
 ### Transform Mortal
 
-|Name|Transformation Mortal [Curse, Kinetic, Mortal, Nature, Water]|
+|Name|Transformation Mortal [Curse, Mortal, Nature, Water]|
 |-|-|
+|Type(s)|Kinetic, Nature|
 |Scope|local (global)|
 |MP Dice|7 (14)|
 |Target(s)|1 entity|
@@ -4572,6 +4726,7 @@ ___
 
 |Name| Greater Domain [Air, Fire, Water, Earth, Spirit]|
 |-|-|
+|Type(s)|Air, Fire, Water, Earth|
 |Scope|local (global)|
 |MP Dice|8 (32)|
 |Target(s)|40ft radius (40ft radius)|+8
@@ -4605,6 +4760,7 @@ ___
 
 |Name|Greater cosmic Seal [Air, Earth, Fire, Nature, Water, Barrier]|
 |-|-|
+|Type(s)|Air, Earth, Fire, Nature, Water|
 |Scope|local (global)|
 |MP Dice|8 (32)|
 |Target(s)|60ft radius (1200ft)|+16
@@ -4639,6 +4795,7 @@ ___
 
 |Name|Profane Resurrection [Curse, Profane]|
 |-|-|
+|Type(s)|-|
 |Scope|global|
 |MP Dice|32|
 |Target(s)|1 mortal|
@@ -4677,6 +4834,7 @@ ___
 
 |Name|Regrowth [Healing, Life, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local|
 |MP Dice|8|
 |Target(s)|1 entity|
@@ -4712,6 +4870,7 @@ ___
 
 |Name|Earthquake [Destruction, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|9 (36)|
 |Target(s)|180ft radius around a point on the ground, (3600ft)|36
@@ -4738,8 +4897,9 @@ Thereafter, the caster can use their main action to open or close a fissure anyw
 
 ___
 ### Fairy Ball/Masquerade
-|Name|Fairy Ball/Masquerade [Healing, Nature, Kinetic, Spirit]|
+|Name|Fairy Ball/Masquerade [Healing, Nature, Spirit]|
 |-|-|
+|Type(s)|Kinetic, Nature|
 |Scope|local (global)|58 (41)
 |MP Dice|9 (36)|
 |Target(s)|60ft radius (1200ft)|12
@@ -4789,6 +4949,7 @@ ___
 
 |Name|Ifrit's Gift [Fire, Spirit, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|9 (36)| 
 |Target(s)|1 entity|
@@ -4822,8 +4983,9 @@ ___
 ___
 ### Mage's Oath
 
-|Name|Mage's Oath [Curse, Divine, Incantation]|
+|Name|Mage's Oath [Curse, Divine]|
 |-|-|
+|Type(s)|Incantation|
 |Scope|local (global)|
 |MP Dice|9 (36)|
 |Target(s)|Up to 9 willing targets|+8
@@ -4859,6 +5021,7 @@ ___
 
 |Name|True Storm [Air, Destruction, Spring, Winter]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|9 (36)|
 |Target(s)|100ft radius column, height 150ft (2000ft radius, height of 1 mile)|30
@@ -4894,6 +5057,7 @@ ___
 
 |Name|Wave [Spring, Travel, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|9 (36)|
 |Target(s)|250ft x 150ft x 100ft (special)|+30
@@ -4927,6 +5091,7 @@ ____
 
 |Name|Avatar [Divine, Profane]|
 |-|-|
+|Type(s)|-|
 |Scope|local (global)|
 |MP Dice|10 (40)|
 |Target(s)|1 entity|
@@ -4968,6 +5133,7 @@ ____
 
 |Name|Edict of Life [Curse, Healing, Nature]|
 |-|-|
+|Type(s)|Nature|
 |Scope|local(global)|
 |MP Dice|10 (40)|
 |Target(s)|1 (10 mile radius)|
@@ -5013,6 +5179,7 @@ ____
 
 |Name|Gift of the Winds [Air, Spirit, Travel]|
 |-|-|
+|Type(s)|Air|
 |Scope|local (global)|
 |MP Dice|10 (40)|
 |Target(s)|8 entities|7
@@ -5050,6 +5217,7 @@ ____
 
 |Name|Mandate of the Deep [Spiritual, Water, Winter]|
 |-|-|
+|Type(s)|Water|
 |Scope|local (global)|
 |MP Dice|10 (40)|
 |Target(s)|80ft radius, (3/4 mile radius)|+22
@@ -5110,6 +5278,7 @@ ____
 
 |Name|Realm of Flame [Destruction, Fire, Spiritual, Summer]|
 |-|-|
+|Type(s)|Fire|
 |Scope|local (global)|
 |MP Dice|10 (40)|
 |Target(s)|110ft radius centred on a square, 160ft height (1 mile, 600ft high)|+19
@@ -5145,6 +5314,7 @@ ____
 
 |Name|True Geomancy [Divine, Earth]|
 |-|-|
+|Type(s)|Earth|
 |Scope|local (global)|
 |MP Dice|10 (40)|
 |Target(s)|80ft radius (1600ft radius)|
@@ -5185,6 +5355,7 @@ ____
 
 |Name|Undying Realm [Curse, Divine, Profane, Spiritual]|
 |-|-|
+|Type(s)|-|
 |Scope|global|
 |MP Dice|40|
 |Target(s)|1000ft radius centred on a square|+10
@@ -5826,6 +5997,7 @@ ___
 
 |Name| []|
 |-|-|
+|Type(s)||
 |Scope||
 |MP Dice||
 |Target(s)|1 entity or an object no larger than 20x20x20ft|
@@ -5848,6 +6020,7 @@ ___
 ###
 |Name| []|
 |-|-|
+|Type(s)||
 |Scope||
 |MP Dice||
 |Target(s)||

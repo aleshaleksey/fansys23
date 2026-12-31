@@ -339,6 +339,7 @@ Spells are by their nature quite varied and cause various effects. This means th
 |parameter|description|example|
 |-|-|-|
 |Name|The name and descriptors of the spell|Wind Walk [Air, Nature, Travel]|
+|Type(s)|The spellcasting abilities that allow this spell to be learned|Air, Incantation|
 |Scope|The scope and descriptors of a spell|Local/Global|
 |MP|The minimum MP dice cost of the spell|3 (12)|
 |Target(s)|The number of entities it affects|1+|
@@ -363,6 +364,7 @@ The clean example would look like:
 |||
 |-|-|
 |Name|Wind Walk [Air, Nature, Travel]|
+|Type(s)| Air, Incantation|
 |Scope|Local (Global)|
 |MP|3 (12)|
 |Target(s)|1+|

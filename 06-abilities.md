@@ -11,6 +11,7 @@
   - [Supernatural Abilities](#supernatural-abilities)
   - [Natural Boons](#natural-boons)
   - [Supernatural Boons](#supernatural-boons)
+  - [Senses and Related](#senses-and-related)
   - [Spellcasting and Related](#spellcasting-and-related)
 6. [Active Abilities (Natural)](#active-abilities-natural)
 7. [Active Abilities (Supernatural)](#active-abilities-supernatural)
@@ -170,24 +171,28 @@ ___
 
 ### Supernatural Boons
 
-- [Blind Sight I-VI](#blind-sight-i-vi)
 - [Blink II](#blink-ii)
 - [Condition Immunity](#condition-immunity)
 - [Energy Affinity](#energy-affinity)
 - [Extra Save](#extra-save)
-- [Heat Sense I-VI](#heat-sense-i-v)
-- [Keen Senses I-III](#keen-senses-i-iii)
-- [Life Sense I-VI](#life-sense-i-vi)
-- [Low-light Vision](#low-light-vision)
 - [Mental Fight](#mental-fight)
 - [Resist Condition](#resist-condition)
 - [Resist Damage](#resist-damage)
 - [Second Soul](#second-soul)
-- [Tremor Sense I-VI](#tremor-sense-i-vi)
-- [Truesight](#truesight-i-vi)
 - [Xenophonia](#xenophonia-i-xiii)
 
+### Senses and Related
+
+- [Blind Sight I-VI](#blind-sight-i-vi)
+- [Heat Sense I-VI](#heat-sense-i-v)
+- [Keen Senses I-III](#keen-senses-i-iii)
+- [Life Sense I-VI](#life-sense-i-vi)
+- [Low-light Vision](#low-light-vision)
+- [Tremor Sense I-VI](#tremor-sense-i-vi)
+- [Truesight](#truesight-i-vi)
+
 ### Spellcasting and Related
+
 - [Aphonic Spell](#aphonic-spell)
 - [Forbidden Spell](#forbidden-spell)
 - [High Arcana](#high-arcana)
@@ -461,7 +466,7 @@ ___
 ___
 #### Flurry
 
-**Description**: As a "secondary action" make an extra attack or combat manoeuvre with a "subtle" weapon and "unarmed strike". If you expend an SP dice, you get to make 2 attack.
+**Description**: As a "secondary action" make an extra attack or combat manoeuvre with a "subtle" weapon OR "unarmed strike". If you expend an SP dice, you get to make 2 attack.
 
 **Special**: A character may flurry with any ["light blade"](11-weapons-armour.md#light-blades) as long as they are not wielding or carrying anything heavier than 1lb anything in their other hand(s).
 
@@ -1917,26 +1922,6 @@ ___
 This section lists passive abilities (boons) which are supernatural in nature.
 
 ___
-#### Blind Sight I-VI
-
-**Type**: (Natural/Supernatural, Class A)
-
-**Description**: Gain the ability to see things even when "blinded" or effectively "blinded". Every time you take this, the range increases by 5ft.
-
-**Prerequisites**:
-
-|Blind Sight level|Range|MP/SP dice prerequisite|Other|
-|-|-|-|-|
-|I|5ft|5|-|
-|II|10ft|11|Blind Sight I|
-|III|15ft|17|Blind Sight II|
-|IV|20ft|23|Blind Sight III|
-|V|25ft|29|Blind Sight IV|
-|VI|30ft|35|Blind Sight V|
-
-**Special**: "Blind Sight" can be either natural or supernatural.
-
-___
 #### Blink II
 
 **Type**: (Supernatural, Class S)
@@ -2026,85 +2011,6 @@ ___
 |9-12|4| Extra Save III|
 |13-16|5| Extra Save IV|
 |17-20|6| Extra Save V|
-
-___
-#### Heat Sense I-V
-
-**Type**: (Natural/Supernatural, Class B)
-
-**Description**: Your vision can detect differences in temperature with pitch black (extreme cold) to blinding white (a blazing fire). You can see warm blooded creatures and other sources of heat even in complete darkness.
-
-**Special**: This ability is blocked as follows:
-
-- At levels I-III: By any solid material thicker than about an inch or by 3ft of water or other liquid.
-- At levels IV-V: By 3ft of earth, wood or organic material, or 1ft of stone or metal. It is also blocked by 10ft of water or other liquid.
-
-**Prerequisites**:
-
-|Heat Sense level|Range|MP dice prerequisite|Other|
-|-|-|-|-|
-|I|15ft|9|-|
-|II|30ft|15|Heat Sense I|
-|III|45ft|21|Heat Sense II|
-|IV|60ft|27|Heat Sense III|
-|V|90ft|33|Heat Sense IV|
-|VI|120ft|39|Heat Sense V|
-
-**Special**: "Heat sense" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
-
-___
-#### Keen Senses I-III
-
-**Type**: (Supernatural, Class B)
-
-**Description**: Select either sight, smell or hearing. You gain advantage on all "observe" rolls based on this sense.
-
-**Prerequisites**:
-
-|Keen Senses level|MP dice prerequisite|Base prerequisite|Other|
-|-|-|-|-|
-|I|8|2|-|
-|II|16|3|Keen Senses I|
-|III|24|4|Keen Senses II?|
-
-**Special**: "Keen senses" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
-
-___
-#### Life Sense I-VI
-
-**Type**: (Supernatural, Class S)
-
-**Description**: You gain the ability to see the life-force of other entities within the range of your "life sense". This sense does not detect "constructs" or "undead".
-
-**Special**:
-
-- Living beings detected by life sense normally do not benefit from concealment vis-a-vis the character with life sense that detected them.
-- An entity with life-sense automatically detects living beings in range unless they have full cover as described above, or are concealed or veiled *from this sense* by supernatural means. Additionally, an entity may attempt to hide from life sense amongst/behind *other* living beings.
-- Optionally, with a perception roll you can distinguish an entity's type, subtype and race/template/kind (threshold, 12, 16, 24), although a separate knowledge roll may be required to identify this if you are unfamiliar with the type, subtype or template.
-- At levels I-III, this ability is blocked by 3ft of earth, wood or organic material, or 1ft of stone or metal.
-- At levels IV-VI, this ability is blocked by 6ft of earth, wood or organic material, or 2ft of stone or metal.
-
-**Prerequisites**:
-
-|Life Sense level|Range|MP dice prerequisite|Other|
-|-|-|-|-|
-|I|15ft|12|-|
-|II|30ft|18|Life Sense I|
-|III|45ft|24|Life Sense II|
-|IV|60ft|30|Life Sense III|
-|V|90ft|36|Life Sense IV|
-|VI|120ft|42|Life Sense V|
-
-___
-#### Low-light Vision
-
-**Type**: (Natural/Supernatural, Class B)
-
-**Description**: You can see in low light conditions (eg a starry night) as if it was daytime. However, you cannot see in pitch black (a sealed cave or the oceanic abyss). A character with low-light vision treats dim light (such as the illumination between the "bright" and "dim" radius of a torch) as bright light, it will then treat a radius twice that as dim light. Thus if the "dim light" radius of a torch ends within 40ft, a character with "low-light vision" would see within 40ft of the torch as if it were in bright light, and between 40-80ft as if it were in dim light.
-
-**Prerequisites**: 15 MP dice.
-
-**Special**: "Low-light vision" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
 
 ___
 #### Mental Fight
@@ -2203,6 +2109,158 @@ ___
 **Limitations**: This "boon" is somewhat niche and has serious ramifications on how a character is played. It should therefore be treated with extreme care.
 
 ___
+#### Xenophonia I-XIII
+
+**Type**: (Natural/Supernatural, Class A-C)
+
+**Description**: Also known as "Speak to X". You are able to communicate vocally to entities of a given subtype *other than your own* in a way that the signals will be understood. Likewise you can understand their communication, vocal or otherwise, if you have the means to detect it.
+
+**Prerequisite:** Xenophonia of various types can be taken in any order, but prerequisites must be obeyed. For example to take xenophonia(undead), a character must be at least level 3, or to take xenophonia(animals) a character must be level 2. On the other hand to take Xenophonia(Fey) a character must be at least level 6 and have at least one other xenophonia, though it can be *any* type, so for example a level 6 character with xenophonia(animal), or a level 7 character with xenophonia(elemental) can both take xenophonia(fey). 
+
+|Entity sub-type|Level Prerequisite|Other|Nature of Ability
+|-|-|-|-|
+|Animal|1|-|Natural/Supernatural (chose)|
+|Plant|3|Xenophonia I|Natural/Supernatural (chose)|
+|Monster|3|Xenophonia I|Supernatural|
+|Humanoid|6|Xenophonia I|Natural/Supernatural (chose)|
+|Dragon|10|Xenophonia II|Supernatural|
+||||
+|Undead|3|-|Supernatural|
+|Fiend|9|Xenophonia III|Supernatural|
+||||
+|Robot|6|-|Natural/Supernatural (chose)|
+|Golem|8|Xenophonia I|Supernatural|
+||||
+|Elemental|4|-|Supernatural|
+|Spirit|6|-|Supernatural|
+|Fey|6|Xenophonia I|Supernatural|
+||||
+|Angel|12|Xenophonia III|Supernatural|
+
+**Limitations**: A character can never gain xenophonia of their own original entity subtype. Thus a humanoid, or a humanoid that has become undead, can never gain "xenophonia: humanoid". Likewise, a spirit, even if it possesses a mortal, would never be able to gain "xenophonia: spirits".
+
+**Special**:
+
+- Even if you can communicate through xenophonia with beings of other types using signals that they understand, the content of your communication may still be incomprehensible to them due to alien minds, incompatible conceptual frameworks or limited intellectual capacity. For example, the concept of death may be alien to certain spirits, while a plant may not have the ability to count, while a hedgehog might not know what a steam train is.
+- Characters with "xenophonia" can never use the ability to understand "glitches" and "divines".
+- A character may only take one type of "xenophonia" per level.
+
+
+___
+### Senses and Related
+
+A character can train or otherwise acquire certain sense which they normally do not possess. Each sense gives a unique set of benefits that offsets potential limitations of darkness, blindness, invisibility and others. (See ["Base rules: Senses"](02-base-rules.md#senses))
+
+|Sense|Is sight|Negate Darkness|Negate Blindness|Negate Invisibility|Ignore physical barriers|
+|-|-|-|-|-|-|
+|[Blind Sight](#blind-sight-i-vi)|Yes|Yes|Yes|Yes|No|
+|[Heat Sense](#heat-sense-i-v)|Yes|Partial|No|Yes/No|Partial|
+|[Keen Sense](#keen-senses-i-iii)|Yes|Partial|No|No|No|No|
+|[Life Sense](#life-sense-i-vi)|Yes|Partial|No|Yes|Partial|
+|[Low Light Vision](#low-light-vision)|Yes|Partial|No|No|No|
+|[Tremor Sense](#tremor-sense-i-vi)|No|Partial|Partial|Partial|Partial|
+|[True Sight](#truesight-i-vi)|Yes|No|No|Yes|No|
+
+___
+#### Blind Sight I-VI
+
+**Type**: (Natural/Supernatural, Class A)
+
+**Description**: Gain the ability to see things even when "blinded" or effectively "blinded". Every time you take this, the range increases by 5ft.
+
+**Prerequisites**:
+
+|Blind Sight level|Range|MP/SP dice prerequisite|Other|
+|-|-|-|-|
+|I|5ft|5|-|
+|II|10ft|11|Blind Sight I|
+|III|15ft|17|Blind Sight II|
+|IV|20ft|23|Blind Sight III|
+|V|30ft|30|Blind Sight IV|
+|VI|45ft|37|Blind Sight V|
+
+**Special**: "Blind Sight" can be either natural or supernatural.
+
+___
+#### Heat Sense I-V
+
+**Type**: (Natural/Supernatural, Class B)
+
+**Description**: Your vision can detect differences in temperature with pitch black (extreme cold) to blinding white (a blazing fire). You can see warm blooded creatures and other sources of heat even in complete darkness.
+
+**Prerequisites**:
+
+|Heat Sense level|Range|MP dice prerequisite|Other|
+|-|-|-|-|
+|I|15ft|9|-|
+|II|30ft|15|Heat Sense I|
+|III|45ft|21|Heat Sense II|
+|IV|60ft|27|Heat Sense III|
+|V|90ft|33|Heat Sense IV|
+|VI|120ft|39|Heat Sense V|
+
+**Special**: This ability is blocked as follows:
+
+- At levels I-III: By any solid material thicker than about an inch or by 3ft of water or other liquid.
+- At levels IV-V: By 3ft of earth, wood or organic material, or 1ft of stone or metal. It is also blocked by 10ft of water or other liquid.
+- At levels IV-V "Heat Sense" allows a character to detect invisible entities and objects in range, if their temperature differs from ambient temperature.
+- "Heat sense" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
+
+___
+#### Keen Senses I-III
+
+**Type**: (Supernatural, Class B)
+
+**Description**: Select either sight, smell or hearing. You gain advantage on all "observe" rolls based on this sense.
+
+**Prerequisites**:
+
+|Keen Senses level|MP dice prerequisite|Base prerequisite|Other|
+|-|-|-|-|
+|I|8|2|-|
+|II|16|3|Keen Senses I|
+|III|24|4|Keen Senses II?|
+
+**Special**: "Keen senses" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
+
+___
+#### Life Sense I-VI
+
+**Type**: (Supernatural, Class S)
+
+**Description**: You gain the ability to see the life-force of other entities within the range of your "life sense". This sense does not detect "constructs" or "undead".
+
+**Special**:
+
+- Living beings detected by life sense normally do not benefit from concealment vis-a-vis the character with life sense that detected them.
+- An entity with life-sense automatically detects living beings in range unless they have full cover as described above, or are concealed or veiled *from this sense* by supernatural means. Additionally, an entity may attempt to hide from life sense amongst/behind *other* living beings.
+- Optionally, with a perception roll you can distinguish an entity's type, subtype and race/template/kind (threshold, 12, 16, 24), although a separate knowledge roll may be required to identify this if you are unfamiliar with the type, subtype or template.
+- At levels I-III, this ability is blocked by 3ft of earth, wood or organic material, or 1ft of stone or metal.
+- At levels IV-VI, this ability is blocked by 6ft of earth, wood or organic material, or 2ft of stone or metal.
+
+**Prerequisites**:
+
+|Life Sense level|Range|MP dice prerequisite|Other|
+|-|-|-|-|
+|I|15ft|12|-|
+|II|30ft|18|Life Sense I|
+|III|45ft|24|Life Sense II|
+|IV|60ft|30|Life Sense III|
+|V|90ft|36|Life Sense IV|
+|VI|120ft|42|Life Sense V|
+
+___
+#### Low-light Vision
+
+**Type**: (Natural/Supernatural, Class B)
+
+**Description**: You can see in low light conditions (eg a starry night) as if it was daytime. However, you cannot see in pitch black (a sealed cave or the oceanic abyss). A character with low-light vision treats dim light (such as the illumination between the "bright" and "dim" radius of a torch) as bright light, it will then treat a radius twice that as dim light. Thus if the "dim light" radius of a torch ends within 40ft, a character with "low-light vision" would see within 40ft of the torch as if it were in bright light, and between 40-80ft as if it were in dim light.
+
+**Prerequisites**: 15 MP dice.
+
+**Special**: "Low-light vision" is a "supernatural" boon when taken with level points, but can be natural as part of a template or monster block.
+
+___
 #### Tremor Sense I-VI
 
 **Type**: (Natural/Supernatural, Class A)
@@ -2252,44 +2310,6 @@ ___
 |VI|180ft|42|Truesight V|
 
 ___
-#### Xenophonia I-XIII
-
-**Type**: (Natural/Supernatural, Class A-C)
-
-**Description**: Also known as "Speak to X". You are able to communicate vocally to entities of a given subtype *other than your own* in a way that the signals will be understood. Likewise you can understand their communication, vocal or otherwise, if you have the means to detect it.
-
-**Prerequisite:** Xenophonia of various types can be taken in any order, but prerequisites must be obeyed. For example to take xenophonia(undead), a character must be at least level 3, or to take xenophonia(animals) a character must be level 2. On the other hand to take Xenophonia(Fey) a character must be at least level 6 and have at least one other xenophonia, though it can be *any* type, so for example a level 6 character with xenophonia(animal), or a level 7 character with xenophonia(elemental) can both take xenophonia(fey). 
-
-|Entity sub-type|Level Prerequisite|Other|Nature of Ability
-|-|-|-|-|
-|Animal|1|-|Natural/Supernatural (chose)|
-|Plant|3|Xenophonia I|Natural/Supernatural (chose)|
-|Monster|3|Xenophonia I|Supernatural|
-|Humanoid|6|Xenophonia I|Natural/Supernatural (chose)|
-|Dragon|10|Xenophonia II|Supernatural|
-||||
-|Undead|3|-|Supernatural|
-|Fiend|9|Xenophonia III|Supernatural|
-||||
-|Robot|6|-|Natural/Supernatural (chose)|
-|Golem|8|Xenophonia I|Supernatural|
-||||
-|Elemental|4|-|Supernatural|
-|Spirit|6|-|Supernatural|
-|Fey|6|Xenophonia I|Supernatural|
-||||
-|Angel|12|Xenophonia III|Supernatural|
-
-**Limitations**: A character can never gain xenophonia of their own original entity subtype. Thus a humanoid, or a humanoid that has become undead, can never gain "xenophonia: humanoid". Likewise, a spirit, even if it posses a mortal, would never be able to gain "xenophonia: spirits".
-
-**Special**:
-
-- Even if you can communicate through xenophonia with beings of other types using signals that they understand, the content of your communication may still be incomprehensible to them due to alien minds, incompatible conceptual frameworks or limited intellectual capacity. For example, the concept of death may be alien to certain spirits, while a plant may not have the ability to count, while a hedgehog might not know what a steam train is.
-- Characters with "xenophonia" can never use the ability to understand "glitches" and "divines".
-- A character may only take one type of "xenophonia" per level.
-
-
-___
 ### Spellcasting
 
 Spell casting abilities come in two flavour: Local and Global. Local spellcasting covers spells which take no longer than an hour to cast, have effects that wear off in a month of less and do not reach further than a mile from the point of casting. They are most useful in battle and situations where an immediate effect is needed. Global spellcasting covers everything else and is used in various applications, from near impenetrable barrier on holy sites, to enchantments that bring fertile harvests to whole kingdoms over the centuries.
@@ -2318,19 +2338,41 @@ ___
 
 **Type**: Supernatural (C-A)
 
-**Description**: Learn 2 spells that are not covered by any ordinary type of spellcasting.
+**Description**: Learn 2 spells that cannot by learned with other types of spellcasting (incantation, kinetic, nature, air, earth, fire, water).
 
 **Original State**: A character with spellcasting can only learn spells with descriptors associated with that spellcasting type (nature and elemental spellcasting), or only the allowed components (incantation and kinetic spellcasting).
 
 **Action**: None. The spells are chosen on levelling up, when the ability is chosen.
 
-**Prerequisite**: The character must have a level of spellcasting of one of the elemental [spellcasting types](#spellcasting-local) that is at least as high as the level of the spells chosen with this ability.
+**Prerequisite**: The character must have a level of spellcasting [spellcasting types](#spellcasting-local) that is at least as high as the level of the spells chosen with this ability.
 
 **Limitation**: 
 
 - The spell cannot have a descriptor opposite to the "spellcasting type" used to obtain it.
 - Many of these spells may cause a shift in character alignment or have negative mechanistic or narrative consequences. Usually these spells have the "profane" or "spirit" descriptors. This should be kept in mind.
-- The spell cannot have a minimum MP dice cost of 8 or higher. For those, ["High Arcana](#high-arcana)" is used.
+
+___
+#### Forbidden Arcana
+
+**Type**: Supernatural (C-A)
+
+**Description**: Learn a spell with a minimum local casting cost of 8 MP dice or higher that are is not covered by any ordinary type of spellcasting.
+
+**Original State**: A character with spellcasting can only learn spells with descriptors associated with that spellcasting type (nature and elemental spellcasting), or only the allowed components (incantation and kinetic spellcasting).
+
+**Action**: None. The spells are chosen on levelling up, when the ability is chosen.
+
+**Prerequisite**: The character must have spellcasting VII of any type and ["Forbidden Arcana"](#forbidden-arcana).
+
+**Limitation**: 
+
+- Many of these spells may cause a shift in character alignment or have negative mechanistic or narrative consequences. Usually these spells have the "profane" or "spirit" descriptors. This should be kept in mind.
+
+|Minimum MP dice casting cost|Level Prerequisite|
+|-|-|
+|8|15|
+|9|17|
+|10|19|
 
 ___
 #### High Arcana

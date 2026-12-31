@@ -713,8 +713,9 @@ In addition an entity might have the following "special" senses that act like si
 - [Blind Sight](06-abilities.md#blind-sight-i-vi)
 - [Heat Sense](06-abilities.md#heat-sense-i-v)
 - [Life Sense](06-abilities.md#life-sense-i-vi)
-- [Tremor Sense](06-abilities.md#tremor-sense-i-vi)
 - [Truesight](06-abilities.md#truesight-i-vi)
+
+[Tremor Sense](06-abilities.md#tremor-sense-i-vi) specifically detects vibrations, hence allowing an entity to detect movement, amongst other things, but not being sufficient for targeted attacks without penalties.
 
 In addition the following ability specifically improves the sense of sight.
 

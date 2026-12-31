@@ -743,6 +743,10 @@ ___
 - [Bind Familiar](06-abilities.md#bind-familiar-i-iv): Amended clause that explains how familiar's ability/resistance works.
 - [Spellcasting](06-abilities.md#spellcasting) - fix wording to make proper limitations.
 - [Elementalism: Touch](06-abilities.md#touch-elemental-touch) - now includes cone form (symmetrical with blast).
+- Add [Forbidden Arcana](06-abilities.md#forbidden-arcana) as a fix for certain working on [Forbidden Spell](06-abilities.md#forbidden-spell) that regularises the rules.
+- [Forbidden Spell](06-abilities.md#forbidden-spell), allow incantation/kinetic spellcasting at a given level to also be a valid prerequisite.
+- [Flurry](06-abilities.md#flurry), correct some wording.
+- []()
 
 ### Spells
 - Added healing descriptor to:
